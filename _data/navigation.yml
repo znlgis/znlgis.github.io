@@ -264,6 +264,14 @@
       icon: 📁
       url: /csharp/sentry/
 
+- title: Java 开发
+  id: java
+  icon: ☕
+  children:
+    - title: Spring AI Alibaba
+      icon: 📁
+      url: /java/spring-ai-alibaba/
+
 - title: AI 系列
   id: ai
   icon: 🤖

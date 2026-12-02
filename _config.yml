@@ -1,6 +1,6 @@
 # 站点配置
 title: znlgis 博客
-description: GIS开发与技术分享 — GDAL · GeoServer · PostGIS · QGIS · OpenLayers · Cesium · FreeCAD · NPOI
+description: GIS开发与技术分享 — GDAL · GeoServer · PostGIS · QGIS · OpenLayers · Cesium · FreeCAD · NPOI · Spring AI Alibaba
 author: znlgis
 baseurl: ""
 url: "https://znlgis.github.io"
@@ -22,7 +22,7 @@ logo: /assets/logo.png
 permalink: pretty
 
 # 站点级关键词（供 jekyll-seo-tag 使用）
-keywords: GIS,GDAL,GeoServer,PostGIS,QGIS,OpenLayers,Cesium,FreeCAD,OCCT,NPOI,C#,CAD,3D,AI,地图开发,空间数据,地理信息系统
+keywords: GIS,GDAL,GeoServer,PostGIS,QGIS,OpenLayers,Cesium,FreeCAD,OCCT,NPOI,C#,Java,Spring Boot,Spring AI,Spring AI Alibaba,智能体,多智能体,大模型应用开发,CAD,3D,AI,地图开发,空间数据,地理信息系统
 
 # 主题配置
 markdown: kramdown

@@ -1,6 +1,6 @@
 # znlgis 博客
 
-GIS 开发与技术分享博客，涵盖 GIS、CAD、C#、3D、AI 等领域，共 **106 个教程系列、1564 篇文章**。
+GIS 开发与技术分享博客，涵盖 GIS、CAD、C#、3D、AI 等领域，共 **107 个教程系列、1585 篇文章**。
 
 在线访问：[https://znlgis.github.io](https://znlgis.github.io)
 
@@ -15,6 +15,7 @@ GIS 开发与技术分享博客，涵盖 GIS、CAD、C#、3D、AI 等领域，�
 | 📐 CAD 开发 | 19 | 258 | FreeCAD · OCCT · KiCad · OpenSCAD · CadQuery · Xbim |
 | 🧊 3D 开发 | 5 | 62 | SuperSplat · Ara3D-SDK · Photo-Sphere-Viewer · Elements |
 | 💻 C# 开发 | 8 | 126 | Admin.NET · Furion · NPOI · ReoGrid · SqlSugar |
+| ☕ Java 开发 | 1 | 21 | Spring AI Alibaba · Spring Boot 4 · Spring AI 2 · Agentic 工作流 |
 | 🤖 AI 系列 | 11 | 129 | Dify · OpenClaw · DeepSeek Harness · OpenCode · OpenGIS-Skills |
 | 🔌 IoT 物联网 | 1 | 25 | KE3036-Keyes-Pico (Raspberry Pi Pico) |
 | 📖 源码解读 | 2 | 40 | Clipper2 · Clipper1 |
@@ -113,6 +114,7 @@ node scripts/check-internal-links.js
 ├── gis/                 # GIS 教程与基础
 ├── cad/                 # CAD 开发教程
 ├── csharp/              # C# 开发教程
+├── java/                # Java 开发教程
 ├── 3d/                  # 3D 开发教程
 ├── ai/                  # AI 系列教程
 ├── iot/                 # IoT 物联网

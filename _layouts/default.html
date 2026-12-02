@@ -103,7 +103,7 @@
                 <main id="main-content" role="main">
                     {%- assign crumbs = page.url | remove: '/index.html' | remove_first: '/' | split: '/' -%}
                     {%- if crumbs.size > 1 -%}
-                    {%- assign top_titles = 'gis|GIS 教程,cad|CAD 教程,csharp|C# 教程,ai|AI 教程,iot|IoT 物联网,3d|3D 开发,others|其他教程,sci|源码解读,demos|演示项目' | split: ',' -%}
+                    {%- assign top_titles = 'gis|GIS 教程,cad|CAD 教程,csharp|C# 教程,java|Java 教程,ai|AI 教程,iot|IoT 物联网,3d|3D 开发,others|其他教程,sci|源码解读,demos|演示项目' | split: ',' -%}
                     {%- assign top_seg = crumbs[0] -%}
                     {%- assign top_title = '' -%}
                     {%- for pair in top_titles -%}
