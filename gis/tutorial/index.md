@@ -32,6 +32,7 @@ title: GIS 技术教程
 | [Geometry API .NET](https://znlgis.github.io/gis/tutorial/geometry-api-net/) | 12章 | ⭐⭐ | Esri 几何 .NET |
 | [GeoPandas 教程](https://znlgis.github.io/gis/tutorial/geopandas/) | 27章 | ⭐⭐ | Python 地理数据分析 |
 | [Shapely 教程](https://znlgis.github.io/gis/tutorial/shapely/) | 20章 | ⭐⭐ | Python 几何操作 |
+| [City2Graph 教程](https://znlgis.github.io/gis/tutorial/city2graph/) | 30章 | ⭐⭐⭐ | 城市空间图 · 异构图 · GNN |
 | [GeoPipeAgent](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/) | 20章 | ⭐⭐⭐ | AI 驱动 GIS 流水线 |
 | [OpenGIS DAF](https://znlgis.github.io/gis/tutorial/opengis-daf/) | 10章 | ⭐⭐⭐ | 方案驱动的 GIS 数据分析与质检 |
 | [GeoLibre 教程](https://znlgis.github.io/gis/tutorial/GeoLibre/) | 26章 | ⭐⭐⭐ | 云原生 GIS 平台 · 浏览器 / 桌面 / 移动端 |
@@ -101,6 +102,7 @@ title: GIS 技术教程
 2. [Shapely 教程](https://znlgis.github.io/gis/tutorial/shapely/) — 几何操作
 3. [GeoPandas 教程](https://znlgis.github.io/gis/tutorial/geopandas/) — 数据分析
 4. [GeoPipeAgent](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/) — AI 流水线
+5. [City2Graph 教程](https://znlgis.github.io/gis/tutorial/city2graph/) — 城市空间图与图神经网络
 
 ---
 
@@ -134,3 +136,4 @@ title: GIS 技术教程
 - [PDAL 教程](https://znlgis.github.io/gis/tutorial/PDAL/)
 - [STAC-COG-TiTiler 教程](https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/)
 - [kjzn 教程](https://znlgis.github.io/gis/tutorial/kjzn/)
+- [city2graph 教程](https://znlgis.github.io/gis/tutorial/city2graph/)
