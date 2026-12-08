@@ -80,6 +80,8 @@ function newAnchors(series, url, dirKey) {
   return out;
 }
 
+// 渲染用的查表（page.path -> {dir, prev, next}）
+const navTable = JSON.parse(fs.readFileSync(path.join(ROOT, '_data', 'chapter_nav.json'), 'utf8'));
 const data = JSON.parse(fs.readFileSync(DATA_PATH, 'utf8'));
 const unexpected = [];
 const knownHit = [];
@@ -95,7 +97,12 @@ for (const [dirKey, urls] of Object.entries(data)) {
     if (oldText === null) { unexpected.push('基线里找不到：' + rel); continue; }
     const before = oldAnchors(oldText);
     if (!before) { alreadyMigrated++; continue; }
-    const after = newAnchors(urls, url, dirKey);
+    // include 直接查表，这里按同一份表比对，确保「渲染用的表」与「基线」一致
+    const entry = navTable[rel];
+    const after = entry
+      ? { dir: entry.dir, ...(entry.prev ? { prev: entry.prev } : {}), ...(entry.next ? { next: entry.next } : {}) }
+      : null;
+    if (!entry) { unexpected.push('导航表里没有这一页：' + rel); continue; }
     checked++;
     if (before.prev && before.prev === dirKey) { fixed.prevPointingToDir++; delete before.prev; }
     if (/^<!-- NAVIGATION -->$/m.test(oldText)) fixed.duplicateSeparator++;

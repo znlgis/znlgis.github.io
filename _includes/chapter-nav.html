@@ -3,31 +3,23 @@
 
   这三个链接原先在 1,600+ 个 Markdown 文件里各抄一遍，顺序靠人记，于是反复出问题：
   导航重复、上一章指向目录、首章带 prev、有一批页面根本没有导航、分隔线时有时无。
-  现在唯一来源是 _data/series.json（由 scripts/series-data.js 生成并校验），
-  顺序按作者原有的 prev/next 链固化在数据里，页面正文不再出现导航结构。
+  现在唯一来源是 _data/chapter_nav.json（由 scripts/series-data.js 生成并校验）。
 
+  用 page.path 直接查表，不用 page.url：Jekyll 渲染时 page.url 是百分号编码的
+  （/gis/.../%E7%AC%AC02...），和数据里的原始中文永远不相等，导航会静默消失。
   不在任何系列里的页面（首页、栏目索引、单页）这里什么也不输出。
 {%- endcomment -%}
-{%- assign series = site.data.series[page.dir] -%}
-{%- if series and series.size > 0 -%}
-  {%- assign idx = -1 -%}
-  {%- for u in series -%}
-    {%- if u == page.url -%}{%- assign idx = forloop.index0 -%}{%- endif -%}
-  {%- endfor -%}
-  {%- if idx >= 0 -%}
-    {%- assign prev_i = idx | minus: 1 -%}
-    {%- assign next_i = idx | plus: 1 -%}
-    {%- assign dir_url = page.dir -%}
+{%- assign nav = site.data.chapter_nav[page.path] -%}
+{%- if nav -%}
 <hr>
 
 <div class="chapter-nav">
-  {%- if prev_i >= 0 and series[prev_i] -%}
-  <a href="https://znlgis.github.io{{ series[prev_i] }}" class="chapter-nav__prev">← 上一章</a>
+  {%- if nav.prev -%}
+  <a href="https://znlgis.github.io{{ nav.prev }}" class="chapter-nav__prev">← 上一章</a>
   {%- endif -%}
-  <a href="https://znlgis.github.io{{ dir_url }}" class="chapter-nav__dir">目录</a>
-  {%- if series[next_i] -%}
-  <a href="https://znlgis.github.io{{ series[next_i] }}" class="chapter-nav__next">下一章 →</a>
+  <a href="https://znlgis.github.io{{ nav.dir }}" class="chapter-nav__dir">目录</a>
+  {%- if nav.next -%}
+  <a href="https://znlgis.github.io{{ nav.next }}" class="chapter-nav__next">下一章 →</a>
   {%- endif -%}
 </div>
-  {%- endif -%}
 {%- endif -%}

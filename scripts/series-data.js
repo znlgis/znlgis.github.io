@@ -23,6 +23,7 @@ const { execFileSync } = require('child_process');
 
 const ROOT = path.resolve(__dirname, '..');
 const DATA_PATH = path.join(ROOT, '_data', 'series.json');
+const NAV_PATH = path.join(ROOT, '_data', 'chapter_nav.json');
 const SKIP_DIRS = new Set(['.git', '_site', 'node_modules', 'vendor', '.bundle', '.idea', 'scripts', 'docs']);
 const SKIP_FILES = new Set(['CONTRIBUTING.md', 'README.md', '404.md', 'about.md']);
 const CHAPTER_RE = /^(?:第(\d+)章|(\d+)[-_.．])/;
@@ -289,6 +290,22 @@ function bootstrap({ dryRun, base }) {
     const sorted = {};
     for (const k of Object.keys(series).sort()) sorted[k] = series[k];
     fs.writeFileSync(DATA_PATH, JSON.stringify(sorted, null, 2) + '\n', 'utf8');
+
+    // 渲染用的查表：以 page.path 为键直接取 prev/dir/next。
+    // 不用 page.url 当键——Jekyll 渲染时 page.url 是百分号编码的（/gis/.../%E7%AC%AC02...），
+    // 数据里是原始中文，两者永远不相等，导航会静默消失（真实踩过的坑）。
+    const nav = {};
+    for (const [dirKey, urls] of Object.entries(sorted)) {
+      urls.forEach((url, i) => {
+        const rel = decodeURI(url.replace(/^\//, '').replace(/\/$/, '')) + '.md';
+        nav[rel] = {
+          dir: dirKey,
+          prev: i > 0 ? urls[i - 1] : null,
+          next: i < urls.length - 1 ? urls[i + 1] : null,
+        };
+      });
+    }
+    fs.writeFileSync(NAV_PATH, JSON.stringify(nav, null, 2) + '\n', 'utf8');
   }
 
   return {

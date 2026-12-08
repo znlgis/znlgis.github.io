@@ -140,6 +140,28 @@ for (const rel of files) {
   for (const u of linked) if (!known.has(u)) add(rel, '索引页链到了不属于本系列的章节：' + u);
 }
 
+// ---- 渲染接线：导航数据与 include 必须真的被布局引用，否则数据再对也渲染不出东西 ----
+// （这正是「数据与正文都干净、线上却没有导航」的失效方式：布局没接上）
+const layoutPath = path.join(ROOT, '_layouts', 'default.html');
+const includePath = path.join(ROOT, '_includes', 'chapter-nav.html');
+if (!fs.existsSync(includePath)) {
+  add('_includes/chapter-nav.html', '章节导航 include 不存在');
+} else {
+  const include = fs.readFileSync(includePath, 'utf8');
+  if (!include.includes('site.data.chapter_nav')) add('_includes/chapter-nav.html', '导航 include 没有读取 site.data.chapter_nav');
+  // 用 page.url 当键会静默失效（渲染时是百分号编码），必须以 page.path 查表
+  if (/site\.data\.chapter_nav\[\s*page\.url\s*\]/.test(include)) add('_includes/chapter-nav.html', '导航 include 用 page.url 查表：渲染时是百分号编码，会静默失效');
+  if (!include.includes('chapter-nav__prev')) add('_includes/chapter-nav.html', '导航 include 没有渲染 prev/next 链接');
+}
+if (!fs.existsSync(layoutPath)) {
+  add('_layouts/default.html', '默认布局不存在');
+} else {
+  const layout = fs.readFileSync(layoutPath, 'utf8');
+  if (!/\{%-?\s*include\s+chapter-nav\.html\s*-?%\}/.test(layout)) {
+    add('_layouts/default.html', '默认布局没有引入 chapter-nav.html：导航数据再正确也不会渲染');
+  }
+}
+
 if (!problems.length) {
   console.log('内容不变式检查通过：' + files.length + ' 个 Markdown 文件');
   process.exit(0);
