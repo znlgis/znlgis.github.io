@@ -81,6 +81,9 @@ function splitFences(text) {
     buf += line;
   }
   if (buf) out.push({ code: inFence, text: buf });
+  // 文件正好以闭合围栏收尾时 buf 已清空，此时不能再用「最后一段是不是代码段」判断未闭合，
+  // 否则正文以代码块结束的页面会被误报（真实误报来源）。
+  out.unclosed = inFence;
   return out;
 }
 
@@ -106,7 +109,7 @@ for (const { file, rel: r } of files) {
   // ---- 代码围栏成对 ----
   const fenceOpeners = (body.match(/^\s*`{3,}/gm) || []).length + (body.match(/^\s*~{3,}/gm) || []).length;
   const fenceSegs = splitFences(body);
-  if (fenceSegs.length && fenceSegs[fenceSegs.length - 1].code) add(r, '代码围栏未闭合');
+  if (fenceSegs.unclosed) add(r, '代码围栏未闭合');
 
   const segs = splitFences(body);
   const prose = segs.filter(s => !s.code).map(s => s.text).join('');
