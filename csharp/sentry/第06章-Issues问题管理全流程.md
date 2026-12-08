@@ -320,7 +320,7 @@ sentry_sdk.capture_exception(
 
 所有 `fingerprint=["database-connection-error"]` 的事件会被归入同一个 Issue。
 
-`{{ default }}` 是一个特殊变量，表示"使用默认分组策略的结果"。当 fingerprint 列表中包含 `{{ default }}` 时，模式为**混合模式**——将默认分组的哈希与自定义值拼接后重新哈希（Salted Hash）。
+{% raw %}`{{ default }}`{% endraw %} 是一个特殊变量，表示"使用默认分组策略的结果"。当 fingerprint 列表中包含 `{{ default }}` 时，模式为**混合模式**——将默认分组的哈希与自定义值拼接后重新哈希（Salted Hash）。
 
 **2. 服务端指纹规则（Server-Side Fingerprinting）**
 

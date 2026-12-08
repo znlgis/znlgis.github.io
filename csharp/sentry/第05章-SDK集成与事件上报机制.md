@@ -875,7 +875,7 @@ Fingerprint（指纹）是用于覆盖 Sentry 默认分组逻辑的用户自定�
 }
 ```
 
-Fingerprint 是一个字符串数组，决定哪些事件应归入同一 Issue 组。`{{ default }}` 是特殊占位符，表示插入 Sentry 默认的分组算法生成的指纹。
+Fingerprint 是一个字符串数组，决定哪些事件应归入同一 Issue 组。{% raw %}`{{ default }}`{% endraw %} 是特殊占位符，表示插入 Sentry 默认的分组算法生成的指纹。
 
 Fingerprint 的正确配置可以：
 - 将不同异常类型的相同业务错误合并到同一组

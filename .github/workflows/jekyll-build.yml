@@ -25,6 +25,8 @@ jobs:
         run: |
           node scripts/check-style-consistency.js
           node scripts/check-internal-links.js
+          node scripts/check-content-invariants.js
+
 
       - name: Setup Ruby
         uses: ruby/setup-ruby@v1
