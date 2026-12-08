@@ -123,13 +123,3 @@ graph TD
 读写 GeoJSON 本身不复杂，难的是编码和坐标系这两个隐式约定。把“先定 CRS、再定编码、最后才解析”的顺序固定下来，跨系统交换数据的坑会少一大半。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/basic/data/Shapefile代码示例/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/basic/data/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/basic/data/FileGDB代码示例/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -307,12 +307,3 @@ LightCAD源码根目录/
 > **下一章**：[第二章：开发环境搭建与项目配置](https://znlgis.github.io/cad/LightCAD/第02章-开发环境搭建与项目配置/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/LightCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/LightCAD/第02章-开发环境搭建与项目配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

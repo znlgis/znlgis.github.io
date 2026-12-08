@@ -701,13 +701,3 @@ SQL-MAP技术让开发者能够完全控制SQL语句，同时享受框架的便�
 > **下一章预告**：第七章将介绍SOD框架的数据窗体开发技术，包括WebForm和WinForm的数据控件使用。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/sod/第05章-OQL查询语言详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/sod/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/sod/第07章-数据窗体开发/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

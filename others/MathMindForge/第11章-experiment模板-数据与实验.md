@@ -530,11 +530,3 @@ experiment 的失败类里，「没采样就写结论」占了很大比重，但
 - sampling 关的 `sampling-ci-miss` 与 inference 关的 `inference-ci-includes-zero` 是同一个教学点：结论要带上不确定性，区间不能自相矛盾；「没采样就写结论」则由运行时、判定器、UI 三层共同拦截。
 
 实验模板想教的能力，说到底是「把话说得能被数据检验」：结论要有样本量，要有区间，要能被同一份数据复算出来。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/MathMindForge/第10章-construct模板-构造与优化/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/第12章-simulate与argue模板/" class="chapter-nav__next">下一章 →</a>
-</div>

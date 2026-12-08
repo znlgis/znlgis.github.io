@@ -62,11 +62,3 @@ title: 附录B 主要标准规范清单
 | CH/T 3021-2018 | 倾斜数字航空摄影技术规程 | 2018-08-17 | 2019-01-01 | 现行 | 倾斜摄影 |
 | GB/T 39612-2020 | 低空数字航摄与数据处理规范 | 2020-12-14 | 2020-12-14 | 现行 | 注意：不是地籍调查规程（常被误引） |
 | CH/T 9024-2014 | 三维地理信息模型数据产品质量检查与验收 | 2014-12-18 | 待核 | 现行 | 三维成果质检 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录A-术语与缩略语/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录C-主要政策与法规文件清单/" class="chapter-nav__next">下一章 →</a>
-</div>

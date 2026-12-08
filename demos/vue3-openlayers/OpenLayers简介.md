@@ -38,13 +38,3 @@ npm install vue3-openlayers
 [OpenLayers官方网站](https://openlayers.org/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/VUE3基础环境搭建/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/vue3-openlayers基础知识简介/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

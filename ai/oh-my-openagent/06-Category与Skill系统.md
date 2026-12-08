@@ -370,13 +370,3 @@ Sisyphus / Atlas
 下一章我们把视角从"高层抽象"切回"工具实现层"，看 OmO 是怎么用 Hashline、LSP、AST-Grep、Tmux 把 Agent 变成有 IDE 级精度的开发者。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/05-工作模式-Ultrawork-Prometheus-Atlas/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/07-核心工具链/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

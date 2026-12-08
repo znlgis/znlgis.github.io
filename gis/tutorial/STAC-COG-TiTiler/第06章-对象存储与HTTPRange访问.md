@@ -382,11 +382,3 @@ imagery/
 | 键设计 | 按时间空间分层，版本或哈希放末尾，避免热点前缀 |
 
 下一章把 STAC 元数据落地：用 pystac 从一堆 COG 生成静态目录，处理相对链接、Collection 划分与校验。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第05章-COG生成校验与优化/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第07章-静态STAC目录构建/" class="chapter-nav__next">下一章 →</a>
-</div>

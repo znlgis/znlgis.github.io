@@ -202,13 +202,3 @@ OCCT 自有 CI 使用 `testgrid` + `testdiff` 对比基准。第三方项目可�
 掌握 Draw 后，OCCT 的“调试维度”立刻提升一档。下一章我们集中讨论 OCCT 在曲面建模与自由形状领域的能力。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/第13章-OCAF应用框架TDFTDocStdXCAF/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第15章-曲面建模与自由形状/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

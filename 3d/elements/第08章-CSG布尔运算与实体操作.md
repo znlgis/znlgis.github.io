@@ -1115,11 +1115,3 @@ model.ToGlTF("staircase_constructed.glb");
 - **ConstructedSolid** 支持嵌套的子操作组合，实现复杂的层次化布尔运算
 
 下一章将讲解 Elements 的材质系统与光照渲染，为模型赋予真实的视觉表现。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/elements/第07章-空间开洞与地形/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/elements/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/elements/第09章-材质光照与渲染/" class="chapter-nav__next">下一章 →</a>
-</div>

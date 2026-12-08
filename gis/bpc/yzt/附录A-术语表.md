@@ -55,11 +55,3 @@ title: 附录A 术语表
 - **维护建议**：项目启动会上把本表打印成签字确认件，新增术语走同样流程；跨年度项目建议每次续期时复核一次。
 
 **接下来**：术语之外，第二道门槛是制度依据——[第03章](https://znlgis.github.io/gis/bpc/yzt/第03章-制度与政策体系/) 把顶层依据的三级结构与核心政策谱系逐层拆开。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yzt/第16章-结论与建议/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/附录B-主要标准规范/" class="chapter-nav__next">下一章 →</a>
-</div>

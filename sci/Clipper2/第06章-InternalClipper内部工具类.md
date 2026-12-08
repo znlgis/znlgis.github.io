@@ -434,11 +434,3 @@ internal static long CheckCastInt64(double val)
 5. **距离计算**：点到线段的最近点
 
 这些方法的高效和正确实现是 Clipper2 稳定运行的基础。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第05章-枚举类型与常量/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第07章-高精度运算/" class="chapter-nav__next">下一章 →</a>
-</div>

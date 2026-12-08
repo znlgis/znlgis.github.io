@@ -587,11 +587,3 @@ CompiledGraph compiled = graph.compile();
 工程上要额外补三块：鉴权（端点默认不做，卡片字段只是声明）、超时（HTTP 调用没设超时，SSE 也不设）、地址（容器场景必须显式配 `card.url`）。这三块都能上移到网关统一解决，前提是卡片上的地址指向网关。
 
 到这里，单个智能体已经能跨进程协作了。但一个分布式系统光“能调通”不够，还要能看、能管、能排障：谁在调用谁、一次请求经过哪些节点、token 花在哪、失败堆在哪个环节。下一章进入 Studio、Admin 与可观测性，把这些运行时信息变成可用的界面和指标。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第17章-MCP集成开发/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第19章-Studio-Admin与可观测性/" class="chapter-nav__next">下一章 →</a>
-</div>

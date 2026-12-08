@@ -365,13 +365,3 @@ foreach (var prop in et2.Properties.Values.Where(p => p.EntityAttribute.State !=
 下一章我们把焦点上移到**应用层**入口 `Xbim.Ifc.IfcStore`。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/第03章-IFC标准与BuildingSMART数据模型基础/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第05章-XbimEssentials体系结构与IfcStore模型容器/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

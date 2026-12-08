@@ -1419,13 +1419,3 @@ class Program
 通过本章的学习，您应该能够快速从数据库生成完整的项目代码，并保持代码与数据库的同步。在下一章中，我们将学习SqlSugar的多数据库支持功能。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第11章-AOP与日志监控/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第13章-多数据库支持/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

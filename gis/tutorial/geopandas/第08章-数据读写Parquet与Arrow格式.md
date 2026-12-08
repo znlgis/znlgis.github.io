@@ -958,13 +958,3 @@ convert_to_parquet("old_data.shp", "new_data.parquet")
 下一章我们将学习 GeoPandas 与数据库的交互，包括 PostGIS 和 Spatialite 的读写操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geopandas/第07章-数据读写矢量文件格式/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geopandas/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geopandas/第09章-数据读写数据库IO/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

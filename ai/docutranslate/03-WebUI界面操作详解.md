@@ -154,13 +154,3 @@ DocuTranslate 支持 `docx`、`xlsx` **保持原格式翻译**（不支持老式
 - 下一章我们专门讲最容易卡住新手的两块配置：大模型 API 与 PDF 解析引擎。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/docutranslate/02-安装部署与快速上手/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/04-大模型与PDF解析引擎配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

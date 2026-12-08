@@ -1170,13 +1170,3 @@ gdal.SetConfigOption('CPL_VSIL_CURL_CACHE_SIZE', '100000000')  # 100MB
 6. 实现并行处理 1000 个栅格文件的批处理脚本。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/第06章-坐标系统与投影转换/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/第08章-Java绑定开发指南/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

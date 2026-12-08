@@ -489,11 +489,3 @@ uvicorn myapp:create_app --factory --workers 4
 | 版本陷阱 | 7.0.0 删除 extensions.core 命名空间，没有 stac_fastapi.core 包 |
 
 下一章接 PostgreSQL：pgstac 的表结构、分区策略、迁移与 SQL 函数，以及它为什么能在亿级 Item 上保持检索性能。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第07章-静态STAC目录构建/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第09章-pgstac与PostgreSQL后端/" class="chapter-nav__next">下一章 →</a>
-</div>

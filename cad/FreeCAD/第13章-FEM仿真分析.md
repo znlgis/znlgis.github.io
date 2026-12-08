@@ -93,13 +93,3 @@ CAD 模型用于制造时包含圆角、倒角、螺纹和小孔，但仿真不�
 FreeCAD FEM 适合学习和中小模型分析。正式工程验证应结合规范、试验、专业求解器和经验审查。不要仅凭一次仿真云图做安全关键决策。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/FreeCAD/第12章-CAM数控加工/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/第14章-Python脚本宏与自动化/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

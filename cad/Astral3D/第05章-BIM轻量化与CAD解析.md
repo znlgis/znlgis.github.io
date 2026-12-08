@@ -874,13 +874,3 @@ class PropertyEditor {
 **下一章预告**：第六章将介绍Astral3D的粒子系统和天气系统，包括粒子效果创建、天气模拟、环境特效等功能的使用方法。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Astral3D/第04章-场景编辑与模型管理/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Astral3D/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Astral3D/第06章-粒子系统与天气系统/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

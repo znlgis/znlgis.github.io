@@ -299,11 +299,3 @@ map.on('popupopen', e => {
 | 事件 | `popupopen` / `popupclose` / `tooltipopen` / `tooltipclose` 同时在地图与图层上触发 |
 | 键盘 | tooltip 只在 `:focus-visible` 时打开；Enter/Space 可触发 marker 的点击 |
 | 移动端 | 悬停 tooltip 不可用，改用 `permanent` 或点击弹窗 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第08章-标记Marker与图标体系/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第10章-控件系统与界面定制/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -301,11 +301,3 @@ map.on('error', (e) => {
 | filter | 两代语法可混用（会告警）；不支持 `feature-state`；zoom 只在整数级别求值 |
 | 表达式约束 | 每个属性带 `expression.parameters`，决定能用 zoom/feature/feature-state 中的哪些 |
 | 校验 | CLI 上 CI；运行时 `validateStyle` 默认 true，错误带路径 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第04章-Map对象与地图生命周期/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第06章-数据源Source体系/" class="chapter-nav__next">下一章 →</a>
-</div>

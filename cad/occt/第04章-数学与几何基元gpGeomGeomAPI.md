@@ -163,13 +163,3 @@ Handle(Geom_BSplineSurface) surf =
 掌握 `gp`、`Geom`、`Geom2d`、`GeomAPI` 与 Adaptor 之后，便可以从纯几何过渡到 B-Rep 拓扑结构。下一章我们将进入 `TopoDS` 与 `BRep`。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/第03章-基础类与底层框架FoundationClasses/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第05章-拓扑数据结构TopoDS与BRep/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

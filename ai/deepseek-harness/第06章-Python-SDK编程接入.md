@@ -355,13 +355,3 @@ with DeepSeekHarness(provider="deepseek-official", model="deepseek-v4-flash") as
 - 生命周期细节：runtime 惰性启动、`events` 仅 root 而 `notifications` 含后代、`session_prompt()` 返回 `MessageId`；SDK 始终以 `--profile <name>` 拉起内置 `dsh`，配置来自 profile 层 → home patch → `patches` 顺序叠加，缺 `dsh_home` 即启动报错，无隐式兜底。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第05章-CLI与Profile-Bundle体系/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第07章-ACP与JSON-RPC自动化接入/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

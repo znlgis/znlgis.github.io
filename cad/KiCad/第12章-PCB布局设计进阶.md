@@ -333,13 +333,3 @@ PCB 最终要装进外壳、固定在设备里。机械问题在电气设计阶�
 多层板设计的核心是权衡：层数换信号质量与成本，铜皮换阻抗与散热，规则换可制造性。这些权衡没有统一答案，取决于产品定位、批量与预算。把每次改板的原因记下来，下一版就能少走一段弯路。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/KiCad/第11章-原理图设计进阶/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/KiCad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/KiCad/第13章-高速电路设计/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

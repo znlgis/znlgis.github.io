@@ -31,11 +31,3 @@ title: 附录D 缩略语对照
 | POI | Point of Interest | 兴趣点 |
 | API | Application Programming Interface | 应用程序接口 |
 | TCO | Total Cost of Ownership | 总拥有成本 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/附录C-主要政策文件/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/附录E-资料来源与使用说明/" class="chapter-nav__next">下一章 →</a>
-</div>

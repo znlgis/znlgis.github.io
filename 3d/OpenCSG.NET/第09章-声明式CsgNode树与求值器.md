@@ -271,11 +271,3 @@ Console.WriteLine($"面数：{solid.Polygons.Count}");
 - `SphereNode` 用**自适应细分**求值（`Tessellation.SegmentsFor`），大半径球面自动加密。
 
 下一章深入声明式 API 最实用的部分——**参数化截面 `Profile2D` 与拉伸建模**：如何用 H 型钢、槽钢、L 型角钢等标准截面配合 `ExtrudeNode` 生成工程型材，以及 `WedgeNode` 楔形体的原理。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第08章-STL导出与文件格式/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第10章-参数化截面与拉伸建模/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -210,13 +210,3 @@ FOSS4G 北美 2012 展示了开源地理空间技术的活力和潜力。会议�
 - [FOSS4G 学术论文](https://www.osgeo.org/foundation-news/foss4g-conference-academic-proceedings-full-proceedings-individual-papers-available-online/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2012-JTS-Performance-Improvements/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2012-PreparedGeometry-Performance/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

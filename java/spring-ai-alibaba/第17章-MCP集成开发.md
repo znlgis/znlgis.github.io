@@ -501,12 +501,3 @@ MCP 把工具从代码里搬到协议里，代价是多了一层网络与生命�
 4. 接入 `ReactAgent` 用 `toolCallbackProviders` 或 `tools`，接入 `StateGraph` 用节点内 `ChatClient` 或内置 `McpNode`；服务端暴露与客户端消费是同一套工具定义的两种方向。
 
 下一章转向分布式：当智能体不再是一个进程里的对象，而是跨机器、跨框架的服务时，A2A 协议与 Nacos 注册中心会接手第16章留下的"编排"问题。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第16章-多智能体编排模式/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第18章-A2A与Nacos分布式智能体/" class="chapter-nav__next">下一章 →</a>
-</div>
-

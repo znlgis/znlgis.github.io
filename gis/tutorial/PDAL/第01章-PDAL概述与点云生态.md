@@ -290,10 +290,3 @@ pdal info --summary hello.las
 | 排错入口 | `--drivers`、`--list-commands`、`pipeline --validate`、`info --summary` |
 
 下一章进入数据层：LAS/LAZ 的文件头字段、point format 0–10 分别携带什么、VLR 与 extra bytes 如何映射成 PDAL 的维度，以及为什么从 LAS 读出来的维度数量常常比“标准字段”多。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第02章-点云数据模型与LASLAZ格式/" class="chapter-nav__next">下一章 →</a>
-</div>

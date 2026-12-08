@@ -856,13 +856,3 @@ public class CompleteDocumentExample
 > **下一章预告**：第十五章将介绍PowerPoint演示文稿操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第13章-Word图片与多媒体/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第15章-PowerPoint演示文稿操作/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

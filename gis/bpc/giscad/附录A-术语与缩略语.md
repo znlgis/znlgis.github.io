@@ -42,11 +42,3 @@ title: 附录A 术语与缩略语
 | 数据底板 | Data Base Plate | 数字孪生流域中的空间数据基础层，含地形、影像、矢量、BIM 等 |
 | 实景三维 | 3D Real Scene | 对生产、生活、生态空间进行真实、立体、时序化表达的数字虚拟空间 |
 | 断链 | Chainage Break | 线性工程中因改线导致的里程桩号不连续，需专门处理 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/giscad/第10章-趋势-风险与行动建议/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/附录B-工具与格式速查/" class="chapter-nav__next">下一章 →</a>
-</div>

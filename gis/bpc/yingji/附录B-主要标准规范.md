@@ -32,11 +32,3 @@ title: 附录B 主要标准规范
 | ISO 22320:2018 | Security and resilience — Emergency management — Guidelines for incident management | 事件管理原则，含统一指挥、协同、全灾种等 |
 
 说明：标准状态与版本以国家标准全文公开系统及主管部门发布为准。使用时应核对标准是否为现行有效版本。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yingji/附录A-术语表/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/附录C-主要政策文件与法律法规/" class="chapter-nav__next">下一章 →</a>
-</div>

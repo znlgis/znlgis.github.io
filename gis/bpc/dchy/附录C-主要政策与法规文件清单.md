@@ -66,11 +66,3 @@ title: 附录C 主要政策与法规文件清单
 | 关于开展 2026 年度一体化调查监测工作的通知 | 自然资办函〔2026〕1038号 | 2026-06-18 成文 | 不再集中调查，转向日常调查监测机制 |
 
 **一处必须纠正的常见误引**：国办发〔2020〕**45**号实际是《关于切实解决老年人运用智能技术困难的实施方案》（2020-11-26 发布），与多测合一无关。营商环境文件为**国办发〔2020〕24号**。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录B-主要标准规范清单/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录D-多测合一成果数据字典设计建议/" class="chapter-nav__next">下一章 →</a>
-</div>

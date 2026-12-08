@@ -360,11 +360,3 @@ map.addLayer({id: 'overlay-layer', type: 'raster', source: 'overlay'});
 | video/image | `coordinates` 顺序为左上、右上、右下、左下 |
 | 删除顺序 | 先 `removeLayer` 再 `removeSource` |
 | 扩展 | `addProtocol` 改取数方式，`addSourceType` 注册新类型 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第05章-样式规范StyleSpec详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第07章-图层Layer体系详解/" class="chapter-nav__next">下一章 →</a>
-</div>

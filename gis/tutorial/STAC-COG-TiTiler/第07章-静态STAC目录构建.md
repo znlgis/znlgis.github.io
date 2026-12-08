@@ -429,11 +429,3 @@ Content-Type 很重要：application/json 与 application/geo+json 会让某些�
 | 规模上限 | 5000 个 Item 以内平铺；需要组合过滤就上 API |
 
 下一章开始搭服务：stac-fastapi 的分层结构、如何实现一个后端、扩展怎么装、以及从零写一个最小可用的内存后端。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第06章-对象存储与HTTPRange访问/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第08章-stac-fastapi服务开发/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -283,13 +283,3 @@ model.SaveAs("HelloIfc.ifc");
 下一章我们专门拆解 IFC 中的**属性集、量集、材料、分类**——这些"语义"信息，往往才是 BIM 项目最有价值的部分。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/第07章-IFC数据查询过滤与LINQ检索/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第09章-属性集量集材料与分类系统/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

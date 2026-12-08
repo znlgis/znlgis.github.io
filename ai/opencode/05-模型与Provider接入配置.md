@@ -284,13 +284,3 @@ llama.cpp 的 `llama-server`（默认 `http://127.0.0.1:8080/v1`）等其它 Ope
 本章你掌握了：模型 ID 格式、默认模型与加载优先级、`small_model` 分流、模型选项与变体、Provider 超时与缓存、OpenCode Zen、本地模型接入、以及 Provider 白/黑名单。其中 `small_model`、变体切换、`setCacheKey`、`reasoningEffort`/`textVerbosity`、本地模型，都是第九章「Token 优化」会反复使用的核心工具。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/opencode/04-配置体系详解与优先级/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/opencode/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/opencode/06-Agent与子代理自定义/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

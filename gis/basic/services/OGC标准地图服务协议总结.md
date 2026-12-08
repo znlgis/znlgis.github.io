@@ -94,12 +94,3 @@ CSW（Catalogue Service for the Web）是OGC（Open Geospatial Consortium）定�
 5. **支持多种元数据模式**：CSW支持多种元数据模式，包括ISO 19115、Dublin Core和FGDC。客户端可以在GetRecords请求中指定所需的元数据模式。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/basic/services/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/basic/services/其他地图服务协议/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

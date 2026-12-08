@@ -913,13 +913,3 @@ public class SheetStatistics
 > **下一章预告**：第四章将介绍Excel单元格操作与数据类型，包括各种数据类型的读写、单元格引用和单元格区域操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第02章-环境搭建与项目配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第04章-Excel单元格操作与数据类型/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

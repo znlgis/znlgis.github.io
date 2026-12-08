@@ -1385,13 +1385,3 @@ public class GdalResource implements AutoCloseable {
 5. 如何在 Spring Boot 项目中集成 GDAL？
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/第07章-Python绑定开发指南/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/第09章-CSharp绑定开发指南/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -1047,13 +1047,3 @@ Faux Provider 同样支持流式输出（使用 `models.stream`）——工具�
 下一章：[第十四章：核心架构pi-agent-core代理运行时](https://znlgis.github.io/ai/pi/14-核心架构pi-agent-core代理运行时/) 将进入 pi-agent-core——看看 Agent 循环、工具执行、事件流、状态管理、消息队列这些"Agent 运行时"层是如何构建在 pi-ai 之上的。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/pi/12-容器化与安全沙箱/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/pi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/pi/14-核心架构pi-agent-core代理运行时/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

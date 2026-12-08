@@ -1070,13 +1070,3 @@ public class StyleManager
 SymbolTable类极大简化了符号表的操作，使我们能够用更少的代码完成更多的工作。下一章我们将学习选择集过滤器，这是CAD二次开发中的另一个重要主题。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/IFoxCAD/第02章-DBTrans事务管理核心教程/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/IFoxCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/IFoxCAD/第04章-选择集过滤器与图元选择教程/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

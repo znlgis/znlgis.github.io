@@ -162,13 +162,3 @@ cobie.ImportFromTable("output.xlsx", out var report);
 下一章我们继续看 Open BIM 生态：IDS 模型校验与 BCF 协同。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/第13章-场景管理Wexbim文件与3D可视化/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第15章-IDS模型校验BCF协同与生态扩展/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

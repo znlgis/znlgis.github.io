@@ -292,11 +292,3 @@ public static int GetTag() => System.Threading.Interlocked.Increment(ref staticT
 - **Tag 系统**（`Interlocked` 全局唯一 ID）贯穿变换缓存与分组去重。
 
 理论到此告一段落。下一章回到实战——用命令式 API 一步步建出一根**冷弯 C 型钢檩条**，把前面所学融会贯通。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第12章-网格导出与工程辅助/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第14章-实战案例冷弯C型钢檩条建模/" class="chapter-nav__next">下一章 →</a>
-</div>

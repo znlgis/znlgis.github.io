@@ -361,11 +361,3 @@ console.log(poly.toGeoJSON(4));
 | 2.0 变化 | 裸几何也包装成 Feature 传回调；`null` 几何自动跳过 |
 | 导出 | `toGeoJSON(precision)` 默认 6 位小数；Circle 导出为点，有损 |
 | 大数据 | Canvas 渲染器 + 视口裁剪 + 几何简化，三者缺一不可 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第12章-坐标系统投影与地理计算/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第14章-插件生态与常用插件/" class="chapter-nav__next">下一章 →</a>
-</div>

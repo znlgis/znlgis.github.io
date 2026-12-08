@@ -153,12 +153,3 @@ RUN ln -sf /usr/share/zoneinfo/Asia/Shanghai /etc/localtime && echo 'Asia/Shangh
 ```
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/basic/env/Windows下的GDAL环境配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/basic/env/" class="chapter-nav__dir">目录</a>
-</div>
-
-<!-- /NAVIGATION -->

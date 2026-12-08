@@ -503,13 +503,3 @@ filtered = median_filter(adc, 5)
 下一章将学习环境光与紫外线传感器。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/10-蜂鸣器与声音输出/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/12-环境光与紫外线传感器/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

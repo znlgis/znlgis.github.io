@@ -129,12 +129,3 @@ title: 图层级GIS数据格式概述
 ## 10. 学习建议
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/basic/data/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/basic/data/Shapefile代码示例/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

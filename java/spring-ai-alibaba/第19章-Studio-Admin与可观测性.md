@@ -299,11 +299,3 @@ public class AgentMetrics {
 记住那个开关：`spring.ai.alibaba.graph.observation.enabled`。以及那两行日志：上下文传播注册成功意味着你的 trace 不会在异步边界断掉。
 
 下一章进入工程化收尾：沙箱隔离、安全边界与生产部署。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第18章-A2A与Nacos分布式智能体/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第20章-沙箱安全与生产实践/" class="chapter-nav__next">下一章 →</a>
-</div>

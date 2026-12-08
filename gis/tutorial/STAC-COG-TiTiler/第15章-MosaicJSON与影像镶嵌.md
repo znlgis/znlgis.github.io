@@ -308,11 +308,3 @@ curl -s -o median.png \
 | `/validate` 是 POST 不是 GET | `extensions/mosaicjson.py` 的路由装饰器 |
 
 下一章把 STAC 和 TiTiler 接起来：不用预生成 MosaicJSON，直接拿 STAC 检索结果驱动出图，以及这条路在什么规模下会失效。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第14章-动态渲染重采样与色彩/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第16章-STAC驱动的动态影像服务/" class="chapter-nav__next">下一章 →</a>
-</div>

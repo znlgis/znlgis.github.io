@@ -180,13 +180,3 @@ if __name__ == "__main__":
 - 下一章讲三项跨工作流的高级能力：术语表、自定义提示词与 JSON 翻译。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/docutranslate/06-ClientSDK编程使用/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/08-术语表与自定义提示词/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

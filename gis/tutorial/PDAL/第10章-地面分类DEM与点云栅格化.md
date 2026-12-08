@@ -413,11 +413,3 @@ pdal pipeline dem.json --filters.smrf.window=50 --filters.smrf.slope=0.2
 | nodata | double/float/int/short 用 -9999；unsigned 用 9999；uchar 用 255 |
 | 补洞 | `window_size`（0 关闭，1=3×3，2=5×5），开大易造假地形 |
 | 与 LAStools | PDAL 强在可嵌入与云数据；las2dem 强在 TIN 插值与工具链 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第09章-点云滤波与噪声处理/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第11章-坐标参考系统与高程基准/" class="chapter-nav__next">下一章 →</a>
-</div>

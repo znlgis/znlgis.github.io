@@ -316,13 +316,3 @@ JTS 提供了完整的三角剖分功能：
 - [约束 Delaunay 三角剖分 - Wikipedia](https://en.wikipedia.org/wiki/Constrained_Delaunay_triangulation)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2018-Shapefiles-Good-Bad-Ugly/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2013-Year-In-Review-2012/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

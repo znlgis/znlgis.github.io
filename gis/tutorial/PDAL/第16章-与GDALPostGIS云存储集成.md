@@ -268,11 +268,3 @@ export GDAL_DISABLE_READDIR_ON_OPEN=EMPTY_DIR
 | 重投影 | `srid` 只声明不转换，坐标得自己转 |
 | 查询 | `where` 里用 `PC_Intersects`/`PC_Tile` 等扩展函数 |
 | 矢量叠加 | `filters.overlay` 给点打属性，坐标系必须预先一致 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第15章-点云分割聚类与特征提取/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第17章-点云可视化与三维发布/" class="chapter-nav__next">下一章 →</a>
-</div>

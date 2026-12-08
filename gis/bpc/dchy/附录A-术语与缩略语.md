@@ -65,11 +65,3 @@ title: 附录A 术语与缩略语
 | CORS | Continuously Operating Reference Station | 连续运行参考站系统 |
 | GNSS | Global Navigation Satellite System | 全球导航卫星系统 |
 | RTK | Real-Time Kinematic | 实时动态定位 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/dchy/第17章-结论与行动建议/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录B-主要标准规范清单/" class="chapter-nav__next">下一章 →</a>
-</div>

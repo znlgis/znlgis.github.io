@@ -95,13 +95,3 @@ Surface 工作台用于创建和修补曲面。适合：
 5. 对比直接使用 STL 与重建参数化模型的差异。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/FreeCAD/第10章-Draft二维绘图与BIM建筑/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/第12章-CAM数控加工/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

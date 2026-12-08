@@ -161,13 +161,3 @@ ct->SetColor(lp, Quantity_Color(Quantity_NOC_RED), XCAFDoc_ColorSurf);
 OCAF 是 OCCT 应用从“算法库”升级到“CAD 应用”的关键。下一章我们看 OCCT 的官方 Python 替代品——Tcl 驱动的 Draw Test Harness。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/第12章-数据交换STEPIGESSTLglTFOBJ/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第14章-Draw测试框架与TCL扩展/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

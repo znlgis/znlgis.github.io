@@ -841,13 +841,3 @@ Orchestrator 的路由机制是整个 `my-opencode-deepseek-config` 配置中设
 理解 Orchestrator 的路由机制，是理解整个配置运作方式的关键。下一章（第六章：技能体系与插件生态）将深入解析 Skills 和 Plugins 如何在 Agent 之上提供可复用的能力封装。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/my-opencode-deepseek-config/04-多Agent体系完全解析/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/my-opencode-deepseek-config/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/my-opencode-deepseek-config/06-技能体系与插件生态/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

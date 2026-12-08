@@ -118,11 +118,3 @@ title: 第11章 商业模式、采购生态与落地 ROI
 4. 应用题：某市局采购变化检测 AI、预算 300 万元。按 7.9 节 ROI 骨架列出要向供应商索取的三项参数，并给出替代率取值与理由。
 5. 为 7.8 节“定价机制未落地”补一条你能查到的数据交易公开信息，注明发布日期与统计口径，说明它能否作为定价证据。
 6. 结合你单位的财务口径，把 7.9 节 ROI 公式改写为一张可填的测算表，标出最难取数的那一项及替代取法。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/gisai/第10章-行业场景与价值量化证据分级与场景矩阵/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/gisai/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/gisai/第12章-合规红线上三层合规栈地图审图与影像阈值/" class="chapter-nav__next">下一章 →</a>
-</div>

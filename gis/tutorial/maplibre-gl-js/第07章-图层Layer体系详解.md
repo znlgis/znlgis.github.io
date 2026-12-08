@@ -317,11 +317,3 @@ map.addLayer({
 | 查询 | 点击用 `queryRenderedFeatures`（受样式影响），统计用 `querySourceFeatures` |
 | 3D | `fill-extrusion-height` 默认 0，必须显式给值 |
 | 常见坑 | before 图层不存在、字体缺失、filter 筛空、feature id 不稳定 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第06章-数据源Source体系/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第08章-表达式与数据驱动样式/" class="chapter-nav__next">下一章 →</a>
-</div>

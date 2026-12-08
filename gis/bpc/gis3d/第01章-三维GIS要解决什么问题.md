@@ -94,11 +94,3 @@ title: 第01章 三维 GIS 要解决什么问题：五层参考架构与概念�
 4. 把三维 GIS、数字孪生、CIM、实景三维四个词各写成一句话定义，再找一个你见过的项目，判断它实际属于哪一类。
 5. 领导要求“做个数字孪生”，预算只够一次性建模、不做数据更新。用 1.3 节判据说明交付后的评价，并给出改法。
 6. 对照 1.1 节，写出你所在行业最需要三维解决的一个问题，并说明二维手段为什么不够。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/前言/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/第02章-标准与数据格式上3DTiles/" class="chapter-nav__next">下一章 →</a>
-</div>

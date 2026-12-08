@@ -770,13 +770,3 @@ OpenLayers 的默认控件样式在 `ol.css` 里，通过 `.ol-control`、`.ol-z
 ---
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/openlayers/第09章-栅格数据与瓦片服务/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/openlayers/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/openlayers/第11章-Interaction交互系统/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

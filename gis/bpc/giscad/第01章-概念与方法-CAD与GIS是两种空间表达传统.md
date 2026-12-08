@@ -212,11 +212,3 @@ CAD 与 GIS 的互操作，背后是三套标准体系在支撑。
 5. 取一份你熟悉的项目图纸或数据集，按 1.2 节六个维度给它做一次“体检”：哪几维已具备 GIS 所需的条件、哪几维必须先补齐才能入库。把结论写成不超过 200 字的一段判断，请同事复述一遍，看他能否听懂。
 
 ---
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/giscad/前言/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/第02章-地矿与能源-地下资源体的几何确权/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -475,13 +475,3 @@ print(f"三角形数: {len(result.geoms)}")
 - 泰森多边形法是 GIS 中最经典的应用之一
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第15章-PreparedGeometry与性能优化/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第17章-shapely-ops高级操作/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

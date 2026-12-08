@@ -373,12 +373,3 @@ if __name__ == "__main__":
 **下一章预告**：[第02章 - 环境搭建与安装配置](https://znlgis.github.io/cad/libredwg/第02章-环境搭建与安装配置/) - 详细介绍如何在不同操作系统上安装和配置LibreDWG开发环境。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/libredwg/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/libredwg/第02章-环境搭建与安装配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

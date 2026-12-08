@@ -517,12 +517,3 @@ Mapsui 5.1.0 是当前的主要版本，带来了多项重要改进：
 5. 访问 Mapsui 官方在线示例，运行并理解一个基础示例。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/Mapsui/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Mapsui/第02章-环境搭建与快速开始/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

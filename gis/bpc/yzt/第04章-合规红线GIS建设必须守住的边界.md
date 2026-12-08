@@ -343,11 +343,3 @@ GB/T 24356—2023《测绘成果质量检查与验收》（2023 年 5 月 23 日
 6. 卫星导航定位基准站一张网服务数据按 2026 年 9 月 4 日公开口径为 7569 座，其中国家级 420 座、省级 3293 座、协同 3856 座。假定某企业提出“一次性买断全国观测数据”的运营方案，用 4.6.1 与 4.6.2 的边界逐条判断其越界之处，并写出你要求对方补充的三类条款。
 
 **接下来**：红线回答的是“能不能上线”，[第05章 标准与规范体系](https://znlgis.github.io/gis/bpc/yzt/第05章-标准与规范体系/) 回答的是“按哪把尺子做”，本章反复引用的 GB/T 24356—2023 与分类分级要求，只有在那一章的效力层级里才能被正确引用。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yzt/第03章-制度与政策体系/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/第05章-标准与规范体系/" class="chapter-nav__next">下一章 →</a>
-</div>

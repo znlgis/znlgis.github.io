@@ -88,13 +88,3 @@ OverlayNG 标志着空间叠加技术的重大进步，使 JTS 及其移植版�
 - [NetTopologySuite OverlayNG 移植](https://github.com/NetTopologySuite/NetTopologySuite)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2021-Fixing-Invalid-Geometry-JTS/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2020-JTS-OverlayNG-Noding-Strategies/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

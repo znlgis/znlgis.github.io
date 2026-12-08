@@ -305,13 +305,3 @@ model.SaveAs("output.ifc");
 下一章我们将深入 IO 层，看看 STEP21、ifcXML、ifcZIP 是如何在 Xbim 中被解析和写出的。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/第04章-XbimCommon通用框架与EXPRESS元模型/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第06章-IFC模型读取解析与STEPXMLZip序列化/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

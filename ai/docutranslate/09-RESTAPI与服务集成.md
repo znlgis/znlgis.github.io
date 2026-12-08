@@ -131,13 +131,3 @@ docutranslate -i --host 0.0.0.0
 - 下一章讲另一种「服务化」形态——把 DocuTranslate 作为 MCP 服务器接入 AI 助手。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/docutranslate/08-术语表与自定义提示词/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/10-MCP集成与AI助手接入/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

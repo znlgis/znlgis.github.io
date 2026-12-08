@@ -195,10 +195,3 @@ SuperSplat 与 `@playcanvas/splat-transform`（命令行/库）互补：前者�
 本章我们建立了对 SuperSplat 的整体认识：它是 PlayCanvas 出品、运行在浏览器中的开源 3D 高斯泼溅编辑器，定位于 3DGS 的“后期处理与发布”环节；技术上基于 TypeScript + PlayCanvas 引擎 + PCUI + Rollup，采用事件驱动架构；功能覆盖加载、选择、编辑、变换、调色、动画、导出与发布。我们还梳理了它在工具链中的位置、源码目录结构与一条循序渐进的学习路线。
 
 下一章我们将深入 3D 高斯泼溅的数学原理与 PLY 数据格式，为后续所有操作打下坚实的理论基础。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/supersplat/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/supersplat/第02章-3D高斯泼溅原理与PLY数据格式/" class="chapter-nav__next">下一章 →</a>
-</div>

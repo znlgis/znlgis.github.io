@@ -414,13 +414,3 @@ export function installBackButtonHandler(
 下一章进入数据侧：内容模型与条目 JSON —— 「换内容 = 换 JSON」这条产品承诺的底层实现。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/CHAGS/第04章-核心契约与游戏生命周期/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/CHAGS/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/CHAGS/第06章-内容数据模型与典故JSON/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

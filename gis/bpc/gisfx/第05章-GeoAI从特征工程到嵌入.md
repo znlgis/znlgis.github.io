@@ -79,11 +79,3 @@ title: 第05章 GeoAI：从特征工程到嵌入
 4. 应用：为一个 Agent 分析流程写验收标准，至少包含工具轨迹留痕、无解识别、不确定性报告三项。
 5. 你的项目预算有限。按“模型 2 : 治理与验证 8”的说法，说明这笔钱具体该花在哪几件事上。
 6. 借 GeoBenchX 的“故意无解”设计思路，为你所在业务写两道应当拒答的测试题，并说明合格答案长什么样。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/gisfx/第04章-分析方法体系从描述到预测/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/gisfx/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/gisfx/第06章-服务互操作工程化与选型矩阵/" class="chapter-nav__next">下一章 →</a>
-</div>

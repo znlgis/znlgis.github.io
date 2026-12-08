@@ -571,11 +571,3 @@ RectClip 提供了优化的矩形裁剪：
 5. **线段版本**：RectClipLines64 处理开放路径
 
 对于矩形裁剪场景，使用 RectClip64 可以获得显著的性能提升。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第16章-ClipperOffset偏移类详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第18章-Minkowski和与差/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -965,13 +965,3 @@ public class ProfessionalReportExample
 > **下一章预告**：第十章将介绍Word文档基础操作，包括文档的创建、打开、保存以及基本结构操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第08章-Excel图表与图形/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第10章-Word文档基础操作/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

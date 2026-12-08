@@ -765,13 +765,3 @@ docker compose exec db pg_dump -U postgres dify > backup.sql
 **下一章预告**：第三章将介绍应用构建基础，包括各种应用类型的创建和配置方法。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/dify/01-Dify平台简介与入门/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/dify/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/dify/03-应用构建基础/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

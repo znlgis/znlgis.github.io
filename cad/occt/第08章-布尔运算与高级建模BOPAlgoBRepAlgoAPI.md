@@ -191,13 +191,3 @@ TopoDS_Shape r2 = BRepAlgoAPI_Fuse(r1, boss);
 布尔运算是 CAD 中最“动手即出错”的部分，务必在熟悉容差体系与诊断手段后再处理工程数据。下一章我们看局部操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/第07章-建模算法概览BRepBuilderAPI与BRepPrimAPI/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第09章-局部操作圆角倒角抽壳偏置扫掠/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

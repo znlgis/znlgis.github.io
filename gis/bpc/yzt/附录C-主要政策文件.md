@@ -38,11 +38,3 @@ title: 附录C 主要政策文件
 - **与附录B的分工**：本表是行政依据（什么时候必须做、做不完有什么后果），标准是技术依据（做到什么程度算合格），两者在验收时通常需要同时引用。
 
 **接下来**：政策的落地形态是制度与流程，拆解见[第03章](https://znlgis.github.io/gis/bpc/yzt/第03章-制度与政策体系/)；政策对合规提出的硬性要求，见[第04章](https://znlgis.github.io/gis/bpc/yzt/第04章-合规红线GIS建设必须守住的边界/)。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yzt/附录B-主要标准规范/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/附录D-数据口径与来源说明/" class="chapter-nav__next">下一章 →</a>
-</div>

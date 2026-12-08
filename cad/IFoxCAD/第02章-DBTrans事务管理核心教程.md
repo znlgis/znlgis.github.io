@@ -878,13 +878,3 @@ if (layer != null && layer.Color.ColorIndex != 1)
 通过DBTrans，我们可以用简洁的代码完成复杂的数据库操作。下一章我们将深入学习SymbolTable类，进一步掌握符号表的高级操作技巧。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/IFoxCAD/第01章-IFoxCAD概述与入门/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/IFoxCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/IFoxCAD/第03章-SymbolTable符号表操作教程/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

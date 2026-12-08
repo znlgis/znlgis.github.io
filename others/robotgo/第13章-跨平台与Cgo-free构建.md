@@ -159,13 +159,3 @@ CGO_ENABLED=0 GOOS=linux GOARCH=arm64 go build -tags wayland .
 本章我们讨论了 RobotGo 的跨平台开发：用 `runtime.GOOS` 与构建约束处理平台差异，理解了传统 Cgo 模式交叉编译的困境，并重点学习了新引入的 Cgo-free 后端——`win`、`wayland`、`libei` 三种纯 Go 后端的构建标签、适用平台、协议依赖与能力限制，以及它们在 CI 多平台构建和 ARM 支持上的价值。下一章我们将把全书所学融会贯通，做一个综合实战项目。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/robotgo/第12章-OpenCV图像识别-gcv/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/robotgo/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/robotgo/第14章-综合实战项目/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

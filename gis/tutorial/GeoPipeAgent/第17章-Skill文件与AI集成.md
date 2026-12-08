@@ -262,13 +262,3 @@ def my_custom_skill():
 **导航**：[← 第十六章：CLI 命令行工具](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第16章-CLI命令行工具/) ｜ [第十八章：自定义步骤与扩展 →](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第18章-自定义步骤与扩展开发/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第16章-CLI命令行工具/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第18章-自定义步骤与扩展开发/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

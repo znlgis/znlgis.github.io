@@ -350,11 +350,3 @@ compiler.Compile();  // 触发首次构建
 - **Utils.Roslyn**：运行时编译，支撑热重载脚本。
 
 理解了这层，你就明白 Ara3D 为何能稳定处理海量数据。下一章我们进入数学基础与 `Ara3D.F8` 的 SIMD 加速。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第02章-环境搭建NuGet包体系与第一个程序/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第04章-数学基础与F8-SIMD加速/" class="chapter-nav__next">下一章 →</a>
-</div>

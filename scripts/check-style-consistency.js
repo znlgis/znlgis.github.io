@@ -46,6 +46,20 @@ const isExcluded = rel => EXCLUDES.some(e => rel === e || rel.startsWith(e + '/'
 
 const rel = p => path.relative(ROOT, p).split(path.sep).join('/');
 
+// 章节导航的唯一来源：目录 -> 有序章节 URL 列表
+function readSeriesData() {
+  const claimed = new Set();
+  try {
+    const data = JSON.parse(fs.readFileSync(path.join(ROOT, '_data', 'series.json'), 'utf8'));
+    for (const urls of Object.values(data)) {
+      for (const u of urls) claimed.add(decodeURI(u.replace(/^\//, '').replace(/\/$/, '')) + '.md');
+    }
+  } catch (e) {
+    // 数据缺失由 series-data.js check 报错，这里不重复告警
+  }
+  return claimed;
+}
+
 function collect(dir, acc) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {
     if (e.name.startsWith('.') || SKIP_DIRS.has(e.name)) continue;
@@ -145,26 +159,15 @@ for (const { file, rel: r } of files) {
   const hasSiblingIndex = fs.existsSync(path.join(ROOT, dir === '.' ? 'index.md' : dir + '/index.md'));
   const isChapter = !isIndexPage && !isStandalone && r !== 'index.md' && hasSiblingIndex;
 
+  // 章节导航不再手写在正文：唯一来源是 _data/series.json，由 _includes/chapter-nav.html 渲染。
+  // 正文里一旦出现导航块，就是退回旧写法，直接拦下。
+  if (prose.includes('class="chapter-nav"')) {
+    add(r, '正文不得手写 .chapter-nav：导航由 _includes/chapter-nav.html 从 _data/series.json 渲染，' +
+      '新教程请用 node scripts/new-tutorial.js 生成后跑 node scripts/series-data.js bootstrap');
+  }
   if (isChapter) {
-    const navs = prose.match(/class="chapter-nav"/g) || [];
-    if (navs.length === 0) {
-      add(r, '章节页缺少 .chapter-nav 尾部导航（写法见 CONTRIBUTING.md）');
-    } else if (navs.length > 1) {
-      add(r, '.chapter-nav 出现 ' + navs.length + ' 次，只应有一个');
-    } else {
-      const block = prose.match(/<div class="chapter-nav">[\s\S]*?<\/div>/);
-      if (!block) {
-        add(r, '.chapter-nav 结构不完整');
-      } else {
-        const bare = (block[0].match(/<a\s/g) || []).length;
-        const mods = (block[0].match(/class="chapter-nav__(prev|dir|next)"/g) || []).length;
-        if (bare !== mods) add(r, '.chapter-nav 里有 <a> 缺少 chapter-nav__prev/dir/next 类');
-        const order = (block[0].match(/chapter-nav__(prev|dir|next)/g) || []).map(s => s.replace('chapter-nav__', ''));
-        if (order.filter(x => x === 'dir').length !== 1) add(r, '.chapter-nav 里 __dir 必须正好一个（指向系列目录）');
-        const idx = order.map(x => ['prev', 'dir', 'next'].indexOf(x));
-        const sorted = idx.slice().sort((a, b) => a - b);
-        if (idx.join() !== sorted.join()) add(r, '.chapter-nav 顺序应为 prev → dir → next，实际 ' + order.join(' → '));
-      }
+    if (!readSeriesData().has(r)) {
+      add(r, '章节页未登记进 _data/series.json（跑 node scripts/series-data.js bootstrap 补齐）');
     }
   }
 

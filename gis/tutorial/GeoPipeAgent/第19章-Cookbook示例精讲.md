@@ -442,13 +442,3 @@ done
 **导航**：[← 第十八章：自定义步骤与扩展开发](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第18章-自定义步骤与扩展开发/) ｜ [第二十章：最佳实践与综合案例 →](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第20章-最佳实践与综合案例/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第18章-自定义步骤与扩展开发/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第20章-最佳实践与综合案例/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

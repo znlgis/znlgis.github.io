@@ -497,13 +497,3 @@ export function ensureSummaries(locale: Locale): Promise<boolean> {
 到这里，内容层的三个问题都答完了：一条内容长什么样、它在什么时机被读、它怎么被守住。下一章进入这些内容真正被消费的地方——八个玩法模板，看同一份 `levelScript` 如何变成可玩的交互。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/BambooBuddy/第05章-Vue应用外壳详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/BambooBuddy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/BambooBuddy/第07章-玩法模板库详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

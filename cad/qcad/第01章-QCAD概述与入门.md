@@ -360,12 +360,3 @@ QCAD提供完整的官方文档：
 **下一章预告**：第二章将详细介绍QCAD在Windows、macOS和Linux平台上的安装方法，以及基本的环境配置和初始设置。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/qcad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/qcad/第02章-安装与环境配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

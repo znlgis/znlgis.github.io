@@ -602,11 +602,3 @@ private void CheckSplitOwner(OutRec outrec)
    - 连接需要合并的点
 
 理解输出结构是理解 Clipper2 如何生成最终结果的关键。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第10章-Vertex与LocalMinima/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第12章-Clipper64裁剪类详解/" class="chapter-nav__next">下一章 →</a>
-</div>

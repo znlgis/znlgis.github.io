@@ -378,11 +378,3 @@ print(f"{n} points in {dt:.2f}s, {n/dt/1e6:.2f} Mpts/s")
 | 数组源 | `Pipeline(arrays=[...])`；配合 `stream_handlers` 可实现低内存输入 |
 | 内嵌 Python | `filters.python` 的 `ins/outs` 契约、`Mask` 删点、`add_dimension` 加维度、返回必须 `True` |
 | 批处理 | 进程池 + `execute_streaming` + 输出存在性检查 + 异常收敛 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第11章-坐标参考系统与高程基准/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第13章-C++开发与自定义Stage/" class="chapter-nav__next">下一章 →</a>
-</div>

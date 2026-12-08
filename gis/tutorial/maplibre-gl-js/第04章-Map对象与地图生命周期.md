@@ -371,11 +371,3 @@ map.on('click', 'poi', (e) => console.log('poi', e.features.length));
 | setStyle | 默认增量 diff；sprite/glyphs 变更会强制全量；`transformStyle` 用于继承旧样式片段 |
 | 事件订阅 | `map.on` 返回 `Subscription`，可 `unsubscribe()`；图层级事件需在 `style.load` 后注册 |
 | 销毁 | `remove()` 必须调用；之后不得再调用 Map 的公开方法，业务定时器要同步清理 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第03章-核心架构与渲染管线/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第05章-样式规范StyleSpec详解/" class="chapter-nav__next">下一章 →</a>
-</div>

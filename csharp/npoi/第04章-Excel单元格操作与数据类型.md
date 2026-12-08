@@ -1166,13 +1166,3 @@ public static class ExcelDataConverter
 > **下一章预告**：第五章将介绍Excel样式与格式化，包括字体、边框、背景色、对齐方式和数字格式等详细设置。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第03章-Excel基础操作-工作簿与工作表/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第05章-Excel样式与格式化/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

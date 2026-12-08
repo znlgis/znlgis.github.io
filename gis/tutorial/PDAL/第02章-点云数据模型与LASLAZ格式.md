@@ -277,11 +277,3 @@ COPC（Cloud Optimized Point Cloud）不是并列的新格式，而是**受约�
 | LAZ | 同格式的压缩变体，`compression: true` 触发 |
 | COPC | 受约束的 LAZ 1.4 + 八叉树，支持 HTTP Range 按块读 |
 | 读取选项 | `start`/`count`/`override_srs`/`default_srs`/`use_eb_vlr`/`threads`(7) |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第01章-PDAL概述与点云生态/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第03章-安装配置与环境搭建/" class="chapter-nav__next">下一章 →</a>
-</div>

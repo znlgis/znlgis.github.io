@@ -350,13 +350,3 @@ public Coordinate[] generateCoordinatesOnly(
 - [Lin.ear th.inking 博客 2015](https://lin-ear-th-inking.blogspot.com/2015/07/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2016-Distance-Metrics-Shape-Similarity/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2010-Single-Sided-Buffers-in-JTS/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

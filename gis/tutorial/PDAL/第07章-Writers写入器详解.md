@@ -424,11 +424,3 @@ pdal sort cloud.laz sorted.laz && pdal translate sorted.laz out.copc.laz -w writ
 | writers.copc | LAS 1.4 固定；`threads` 默认 10；先 sort 再写 |
 | writers.text | `format` 默认 csv，`precision` 默认 3，`keep_unspecified` 默认 true |
 | 多输出 | `#` 占位符逐 view 写；无 `#` 则聚合；writer 只能串联不能分叉 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第06章-Readers读取器详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第08章-几何裁剪与重投影过滤器/" class="chapter-nav__next">下一章 →</a>
-</div>

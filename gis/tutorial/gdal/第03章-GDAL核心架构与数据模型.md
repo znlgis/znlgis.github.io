@@ -956,13 +956,3 @@ ds = None
 7. 编写代码将 WGS84 坐标转换为 Web Mercator 坐标。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/第02章-GDAL安装与环境配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/第04章-栅格数据处理基础/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

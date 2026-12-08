@@ -922,13 +922,3 @@ public static class LayerGroupErrorHandler
 - [GeoServer REST API - Layer Groups](https://docs.geoserver.org/latest/en/api/#1.0.0/layergroups.yaml)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/第07章-样式管理与SLD配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/第09章-命名空间管理/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -163,13 +163,3 @@ MaximumInscribedCircle 算法支持：
 - [GeoPandas maximum_inscribed_circle](https://geopandas.org/en/latest/docs/reference/api/geopandas.GeoSeries.maximum_inscribed_circle.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2025-Coverage-Cleaning-in-JTS/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2024-JTS-Topological-Relationships-RelateNG/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

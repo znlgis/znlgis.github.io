@@ -52,13 +52,3 @@ GeoServer 和 PostGIS 不必提前学。前端先把地图跑起来，用公开�
 这些资料不用全看完再动手。先把 Vue 3 和 OpenLayers 的基础示例跑通，其余的遇到问题再查，效率比通读高得多。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/vue3-openlayers基础知识简介/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/functional-requirement/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

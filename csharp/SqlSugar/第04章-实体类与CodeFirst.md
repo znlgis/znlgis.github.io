@@ -951,13 +951,3 @@ public class MigrationVersion
 通过本章的学习,你应该能够熟练设计实体类并使用CodeFirst功能管理数据库结构。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第03章-数据库连接与配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第05章-基础CRUD操作/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -254,11 +254,3 @@ Console.WriteLine($"ascii: {asc.TriangleCount} 面 / {asc.Bytes} 字节");
 - 实践上注意 ASCII/二进制的取舍、水密性、无单位约定、分辨率（第 12 章的自适应细分为此而生）、以及用 `using` 正确释放写入器。
 
 至此，命令式 API 的"创建—组合—变换—导出"闭环全部打通。下一章我们转向**声明式 API**——用不可变的 `CsgNode` 树来描述建模意图，为序列化和参数化持久化打下基础。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第07章-几何变换平移旋转与缩放/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第09章-声明式CsgNode树与求值器/" class="chapter-nav__next">下一章 →</a>
-</div>

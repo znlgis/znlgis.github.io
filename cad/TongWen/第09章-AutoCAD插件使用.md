@@ -841,13 +841,3 @@ AutoCAD 插件共提供 22 个命令行命令，按使用频率和功能分为�
 > **厂商发布渠道**：[厂商站点](https://shandianweihu.com/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/TongWen/第08章-质量检查与报告/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/TongWen/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/TongWen/第10章-批量处理与命令行/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

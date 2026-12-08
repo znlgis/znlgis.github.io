@@ -585,13 +585,3 @@ public class CacheDeploymentManager
 - [GeoServer 缓存文档](https://docs.geoserver.org/latest/en/user/geowebcache/index.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/第12章-覆盖范围与栅格数据管理/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/第14章-资源与模板管理/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

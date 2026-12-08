@@ -284,11 +284,3 @@ Console.WriteLine($"实例数: {beams.Instances.Count}, 包围盒尺寸: {bounds
 - `Model3DExtensions` 与 `Model3DBuilder` 提供函数式与增量式两种构建/处理风格。
 
 下一章我们把模型**读写到磁盘**——BFAST、G3D、PLY、glTF、VIM、STEP、GeoJSON 等格式。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第05章-几何与网格建模/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第07章-文件IO与三维数据格式/" class="chapter-nav__next">下一章 →</a>
-</div>

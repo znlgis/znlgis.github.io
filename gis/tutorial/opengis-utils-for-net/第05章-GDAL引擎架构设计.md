@@ -995,13 +995,3 @@ public void SafeWrite(OguLayer layer, string path, string driverName)
 理解GDAL引擎的实现细节，有助于解决实际开发中遇到的问题，并进行必要的扩展和优化。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/opengis-utils-for-net/第04章-统一图层模型详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/opengis-utils-for-net/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/opengis-utils-for-net/第06章-数据格式转换实战/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

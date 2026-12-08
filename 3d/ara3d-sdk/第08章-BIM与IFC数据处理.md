@@ -206,11 +206,3 @@ DataTableExportUtils.WriteSqlite(bim.ToDataTable(), "building.db");
 - 借助 `ParquetUtils`/`DuckDbUtils`/`ExcelUtils`/`DataTableExportUtils`，BIM 数据可无缝进入现代数据分析生态。
 
 下一章转向交互式创作——Ara3D Studio 的插件（脚本组件）开发。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第07章-文件IO与三维数据格式/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第09章-Ara3D-Studio插件开发/" class="chapter-nav__next">下一章 →</a>
-</div>

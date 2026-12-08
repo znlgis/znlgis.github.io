@@ -1101,13 +1101,3 @@ gdf = gpd.read_file("data.geojson")
 > - [GeoPandas 合并数据指南](https://geopandas.org/en/stable/docs/user_guide/mergingdata.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geopandas/第03章-核心架构与数据模型/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geopandas/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geopandas/第05章-GeoSeries与几何对象/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

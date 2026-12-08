@@ -95,13 +95,3 @@ STRtree（Sort-Tile-Recursive 树）的实现得到了改进：
 - [GEOS 项目](https://libgeos.org/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2014-Constrained-Delaunay-Triangulation/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2012-JTS-Performance-Improvements/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -884,12 +884,3 @@ https://gitlab.com/kicad/code/kicad
 下一章我们将详细介绍KiCad的环境搭建与安装配置，包括高级配置选项和开发环境的准备。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/KiCad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/KiCad/第02章-环境搭建与安装配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

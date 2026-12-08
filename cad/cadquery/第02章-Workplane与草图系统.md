@@ -769,13 +769,3 @@ cq.exporters.export(result, "t_slot_plate.step")
 下一章我们将学习3D建模操作，包括拉伸、旋转、扫略、放样等核心功能。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/cadquery/第01章-CadQuery概述与入门/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/cadquery/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/cadquery/第03章-3D建模操作/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

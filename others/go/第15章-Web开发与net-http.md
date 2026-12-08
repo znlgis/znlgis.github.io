@@ -299,13 +299,3 @@ func main() {
 下一章我们将学习 Go 的数据库编程。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/go/第14章-内存管理与运行时/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/go/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/go/第16章-数据库编程/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

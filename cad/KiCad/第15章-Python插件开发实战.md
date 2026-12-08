@@ -563,13 +563,3 @@ board.save()
 通过本章学习，读者可以开发自己的KiCad插件，扩展软件功能。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/KiCad/第14章-Python脚本开发基础/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/KiCad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/KiCad/第16章-源码架构与编译环境/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

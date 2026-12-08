@@ -601,13 +601,3 @@ public String prepareForWeb(WktLayer layer) {
 下一章将介绍PostGIS数据库的交互操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/demos/gistools-tutorial/第06章-Shapefile处理/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/demos/gistools-tutorial/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/demos/gistools-tutorial/第08章-PostGIS数据库/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -48,11 +48,3 @@ title: 附录A 术语表
 | 低功耗广域网 | NB-IoT | 面向物联网的低功耗广域通信技术，常用于智能水表 |
 | 监控与数据采集 | SCADA | 对厂站设备进行远程监视与控制的系统 |
 | 智能体 | Agent | 能感知环境并自主采取行动以实现目标的人工智能程序 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/第16章-结论与建议/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/附录B-主要标准规范/" class="chapter-nav__next">下一章 →</a>
-</div>

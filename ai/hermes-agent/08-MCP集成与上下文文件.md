@@ -354,13 +354,3 @@ HERMES_LOG_LEVEL=debug hermes          # 看运行时日志
 下一章我们把 Hermes "扩散"出去：消息网关与 15+ 平台接入。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/hermes-agent/07-技能记忆与自学习闭环/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/hermes-agent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/hermes-agent/09-消息网关与多平台接入/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

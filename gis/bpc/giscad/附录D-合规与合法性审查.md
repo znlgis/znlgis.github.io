@@ -225,10 +225,3 @@ CAD 与 GIS 协作同时触及三类受管制对象：测绘活动、地理信�
 | Open Database License 1.0 | — | — | https://opendatacommons.org/licenses/odbl/1-0/ |
 
 表中施行日期标“—”者，为该文件公开文本未给出统一施行日期的情形；引用以链接页面现行文本为准。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/giscad/附录C-事实核查汇总/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/" class="chapter-nav__dir">目录</a>
-</div>

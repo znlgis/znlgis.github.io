@@ -926,12 +926,3 @@ public class BatchProcessor
 希望这些案例能够帮助读者在实际项目中更好地应用IFoxCAD进行CAD二次开发。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/IFoxCAD/第07章-图元操作与几何处理教程/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/IFoxCAD/" class="chapter-nav__dir">目录</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -155,13 +155,3 @@ result.save(fmt="markdown")
 - 记住：大模型负责「翻译」，MinerU 负责「把 PDF 变文本」，二者独立配置。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/docutranslate/03-WebUI界面操作详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/05-支持的文件格式与工作流详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

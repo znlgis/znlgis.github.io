@@ -454,11 +454,3 @@ if (trace.failureClass) {
 - 旋转变体门是恒真的，已删除；变体数据还在做内容校验，但不再当迁移证据。真正的迁移门只剩 pattern 的换表征那一处。
 
 rule 关想教的东西，其实不是「写对一段 17 块的程序」，而是「用重复把 17 块压成 12 块」这个动作。程序只是它留下的证据。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/MathMindForge/第08章-六个模板总览与pattern/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/第10章-construct模板-构造与优化/" class="chapter-nav__next">下一章 →</a>
-</div>

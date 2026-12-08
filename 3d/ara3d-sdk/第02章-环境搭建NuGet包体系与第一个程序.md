@@ -212,11 +212,3 @@ global using Ara3D.Utils;
 - 掌握了 `GlobalUsings` 与常见问题排查。
 
 下一章开始，我们进入 SDK 的基石——`Ara3D.SDK.Core` 核心基础库，理解它为何能高效处理海量数据。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第01章-Ara3D-SDK全景概览与学习路线/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第03章-核心基础库Core详解/" class="chapter-nav__next">下一章 →</a>
-</div>

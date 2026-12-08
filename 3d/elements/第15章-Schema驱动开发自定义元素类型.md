@@ -1179,11 +1179,3 @@ if (result.Success)
 掌握了 Schema 驱动开发后，你可以将 Elements 从"使用内置类型建模"升级为"定义领域类型 → 自动生成代码 → 构建专属 BIM 数据模型"，真正将建筑模型变成可编程、可扩展的代码资产。
 
 下一章将通过一个完整的综合案例，串联本教程所有的知识点——从几何创建到序列化导出，从空间搜索到自定义类型，构建一个可交付的建筑信息模型。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/elements/第14章-组件化生成/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/elements/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/elements/第16章-实战案例综合建模项目/" class="chapter-nav__next">下一章 →</a>
-</div>

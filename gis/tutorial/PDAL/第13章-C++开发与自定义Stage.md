@@ -409,11 +409,3 @@ const PointViewSet& views = mgr.views();
 | 生命周期 | `initialize → addDimensions → prepared → ready → run/processOne → done` |
 | C++ 调用 | `StageFactory` 手工连线；`PipelineManager` 支持 JSON 与 `makeReader/makeFilter/makeWriter` |
 | 构建 | `find_package(PDAL 2.5 REQUIRED CONFIG)` + `CMAKE_CXX_STANDARD 17` |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第12章-Python绑定与批处理开发/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第14章-Entwine与EPT点云索引/" class="chapter-nav__next">下一章 →</a>
-</div>

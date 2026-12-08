@@ -969,13 +969,3 @@ spatialite mydata.sqlite ".loadshp roads result" -c UTF-8
 下一章将介绍如何将编写好的 SKILL.md 集成到不同的 AI 编程工具中，让它们真正"学会"这些技能。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/opengis-skills/02-三层索引架构/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/opengis-skills/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/opengis-skills/04-AI工具集成指南/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

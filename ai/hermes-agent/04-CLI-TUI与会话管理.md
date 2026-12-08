@@ -370,13 +370,3 @@ curl http://localhost:8000/v1/chat/completions \
 下一章我们深入"模型层"：让 Hermes 真正发挥它"模型自由度"。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/hermes-agent/03-安装初始化与首次对话/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/hermes-agent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/hermes-agent/05-模型供应商与配置体系/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

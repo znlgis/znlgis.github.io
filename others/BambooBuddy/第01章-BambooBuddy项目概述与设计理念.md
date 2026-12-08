@@ -287,12 +287,3 @@ BambooBuddy/
 下一章把视角拉近一层：这套东西到底由哪些包组成、版本为什么锁在这些数字上、Vite 配置里那几条 `chunkFileNames` 规则各自解决什么问题。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/BambooBuddy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/BambooBuddy/第02章-技术栈与工程结构/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -445,13 +445,3 @@ turn flow 里的事件分两种 dispatch 语义（第 8 章讲过 Cordis 的 `ct
 - 整个循环是第 8 章 Cordis 范式的展开：插件用 waterfall 事件拼出 agent 循环，无一环节不可替换。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第09章-源码架构与仓库布局/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第11章-Capability-Seam与核心子系统/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

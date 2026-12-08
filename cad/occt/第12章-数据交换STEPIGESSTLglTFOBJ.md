@@ -233,13 +233,3 @@ wr.Perform(doc, fileInfo, Message_ProgressRange());
 数据交换贯穿 CAD 与下游工具链。下一章我们将进入 OCAF，让 OCCT 应用具备“工程文档”的能力。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/第11章-可视化框架V3dAISGraphic3dPrs3d/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第13章-OCAF应用框架TDFTDocStdXCAF/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

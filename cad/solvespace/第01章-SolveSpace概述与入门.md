@@ -302,12 +302,3 @@ SolveSpace使用 `.slvs` 作为原生文件格式。文件是纯文本格式，�
 - 下一章: [第02章 - 安装与环境配置](https://znlgis.github.io/cad/solvespace/第02章-安装与环境配置/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/solvespace/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/solvespace/第02章-安装与环境配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

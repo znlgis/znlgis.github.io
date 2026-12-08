@@ -33,11 +33,3 @@ title: 附录D 数据口径与来源说明
 - **复核方法**：先按[附录E](https://znlgis.github.io/gis/bpc/yzt/附录E-资料来源与引用规范/)的分级判断来源层级，再回到一级或二级来源原页比对，最后记录“核验日 + 来源 + 结论”。
 
 **接下来**：数字的可核验性，最终取决于来源分级与检索时点——[附录E](https://znlgis.github.io/gis/bpc/yzt/附录E-资料来源与引用规范/) 给出三级来源划分、引用原则与本次检索时点。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yzt/附录C-主要政策文件/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/附录E-资料来源与引用规范/" class="chapter-nav__next">下一章 →</a>
-</div>

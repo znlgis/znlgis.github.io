@@ -611,13 +611,3 @@ public class CityRepository : ISpatialRepository<City>
 - [Npgsql EF Core 空间支持](https://www.npgsql.org/efcore/mapping/nts.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/NetTopologySuite/第09章-PostGIS数据库集成/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/NetTopologySuite/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/NetTopologySuite/第11章-坐标系转换与投影/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

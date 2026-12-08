@@ -542,13 +542,3 @@ public partial class MainForm : Form
 **下一章预告**：第13章将介绍 WPF 桌面应用开发。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/SharpMap/第11章-空间查询与分析/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/SharpMap/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/SharpMap/第13章-WPF桌面应用开发/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

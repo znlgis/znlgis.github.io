@@ -1522,13 +1522,3 @@ public class BestPractices
 掌握SqlSugar是进行业务开发的基础。在下一章中，我们将学习前端Vue3的开发指南。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/Admin.NET/第04章-权限系统与多租户实现/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/Admin.NET/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/Admin.NET/第06章-前端Vue3开发指南/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

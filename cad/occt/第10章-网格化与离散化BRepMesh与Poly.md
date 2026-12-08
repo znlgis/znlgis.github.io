@@ -155,13 +155,3 @@ OCCT 自带的 `Poly_MakerOfCDT`、`Poly_CoherentTriangulation` 提供网格一�
 完成网格化后，OCCT 的几何 → 拓扑 → 离散 链路就已经齐全。下一章我们抽身到“可视化”，讲 V3d/AIS/Graphic3d 体系。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/第09章-局部操作圆角倒角抽壳偏置扫掠/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第11章-可视化框架V3dAISGraphic3dPrs3d/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -118,12 +118,3 @@ OCCT 是一个传统的 C++ 库，但它采用了若干独特的设计：
 后续 17 章按以下顺序展开：环境与构建（第02章）、底层框架（第03章）、几何与拓扑（第04–06章）、建模算法（第07–09章）、网格化（第10章）、可视化（第11章）、数据交换（第12章）、OCAF（第13章）、Draw（第14章）、曲面（第15章）、性能（第16章）、生态集成（第17章）、综合实战（第18章）。每一章都尽量结合源码路径、官方文档章节、典型 API 与示例代码，使读者既能快速上手，又能在源码中找到对应实现。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第02章-源码获取编译与开发环境配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

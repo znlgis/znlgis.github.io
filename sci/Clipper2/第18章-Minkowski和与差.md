@@ -637,11 +637,3 @@ Minkowski 和与差是强大的几何运算：
 7. **形态学组合**：开运算 `(A ⊖ B) ⊕ B`（剔突起、断窄桥）、闭运算 `(A ⊕ B) ⊖ B`（填凹陷、弥窄缝）、梯度 `(A ⊕ B) \ (A ⊖ B)`（边界带）
 
 正确使用这些运算可以解决许多实际问题。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第17章-RectClip矩形裁剪优化/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第19章-PolyTree多边形树结构/" class="chapter-nav__next">下一章 →</a>
-</div>

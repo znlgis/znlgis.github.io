@@ -1263,13 +1263,3 @@ opengis-skills 中的 CAD 分类包含 `cad/tongwen/SKILL.md`——一个 AutoCA
 这 17 个技能覆盖了从"搭应用"到"写代码"、从"学方法"到"译文档"、从"自建推理服务"到"多 Agent 协作"的完整 AI 工具链。结合前几章介绍的 GIS、CAD、C# 等领域的 73 个技能，opengis-skills 为用户提供了在 AI 辅助下完成专业领域开发的完整能力闭环。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/opengis-skills/07-CSharp技能详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/opengis-skills/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/opengis-skills/09-IoT与3D与Others详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

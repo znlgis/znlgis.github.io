@@ -754,12 +754,3 @@ image.Save("themed_map.png");
 **下一章预告**：第02章将详细介绍开发环境配置和项目创建，包括 Visual Studio 项目配置、引用管理和第一个 SharpMap 应用的创建。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/SharpMap/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/SharpMap/第02章-环境配置与项目创建/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

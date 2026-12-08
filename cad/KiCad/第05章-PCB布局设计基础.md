@@ -964,13 +964,3 @@ Gerber是PCB制造的标准文件格式。
 通过本章的学习，读者应该能够独立完成简单的双面PCB设计。在下一章中，我们将学习元器件库和封装管理的详细内容。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/KiCad/第04章-原理图设计基础/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/KiCad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/KiCad/第06章-元器件库与封装管理/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

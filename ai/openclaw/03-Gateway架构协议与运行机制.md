@@ -70,13 +70,3 @@ Gateway 读取 `~/.openclaw/openclaw.json` 并严格校验 schema。配置错误
 理解 Gateway 后，OpenClaw 的其他功能都更清晰：通道是入口，Agent 是执行者，工具是行动力，技能是方法，插件是扩展，安全策略则由 Gateway 统一协调。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/openclaw/02-安装环境准备与快速上手/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/openclaw/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/openclaw/04-配置体系模型接入与认证管理/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

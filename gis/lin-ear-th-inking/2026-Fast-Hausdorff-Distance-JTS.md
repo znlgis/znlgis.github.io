@@ -197,12 +197,3 @@ JTS `DirectedHausdorffDistance` 类为所有 JTS 几何类型提供了快速、�
 - [JTS 中的距离度量与形状相似性](https://znlgis.github.io/gis/lin-ear-th-inking/2016-Distance-Metrics-Shape-Similarity/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2026-Hausdorff-Distance-Challenge/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

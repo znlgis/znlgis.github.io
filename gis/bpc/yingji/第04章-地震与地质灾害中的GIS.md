@@ -360,11 +360,3 @@ GIS 在这一环的作用常被低估。它不只是画落区，更是把责任�
 4. 对照“双控”分级思路，说明风险区（无具体隐患点）应当由谁巡查、依据什么降级，以及最常见的执行偏差。
 5. 用一句话解释“插值不会告诉你它填补的是无数据区”，并举一个在地震区划或场地修正中因此出错的例子。
 6. 本章提到灾损统计用“间”、空间分析用“栋”。请设计一个“栋—间”换算的最小方案，说明换算系数的地区差异如何处理。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yingji/第03章-应急管理业务全景与GIS应用地图/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/第05章-洪涝台风与城市内涝/" class="chapter-nav__next">下一章 →</a>
-</div>

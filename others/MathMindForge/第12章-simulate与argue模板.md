@@ -489,11 +489,3 @@ export function rotationFlipsColoring(script: ArgueScript, quarter: 1 | 2 | 3): 
 - 迁移门的唯一价值是判别力。rule 与 argue 的旋转门都被证明恒真后删除，真正的迁移门只剩 pattern 的换表征与 experiment 的换种子。
 
 两个模板最终指向同一件事：把「我觉得」变成「可检查」。simulate 用指标对账，argue 用证书对账；一个靠重算，一个靠推导。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/MathMindForge/第11章-experiment模板-数据与实验/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/第13章-画布系统与双视图/" class="chapter-nav__next">下一章 →</a>
-</div>

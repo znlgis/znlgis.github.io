@@ -830,13 +830,3 @@ if (extrusion.z < 0) {
 **下一章预告**：[第04章 - 核心架构与数据结构](https://znlgis.github.io/cad/libredwg/第04章-核心架构与数据结构/) - 深入了解LibreDWG的内部架构设计和主要数据结构。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/libredwg/第02章-环境搭建与安装配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/libredwg/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/libredwg/第04章-核心架构与数据结构/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

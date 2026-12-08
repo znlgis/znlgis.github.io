@@ -194,13 +194,3 @@ JTS 的外部和内部多边形包络功能为几何简化和空间分析提供�
 - [Concave Hull 算法论文](https://arxiv.org/pdf/1309.7829)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2022-Validating-Polygonal-Coverages/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2022-DE-9IM-Spatial-Predicates/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

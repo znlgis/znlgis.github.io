@@ -648,13 +648,3 @@ OQL是SOD框架的核心特性之一，熟练掌握OQL可以让你高效地进�
 > **下一章预告**：第六章将深入讲解SQL-MAP技术，包括XML配置、参数化查询、DAL代码生成等内容。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/sod/第04章-实体类与ORM映射/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/sod/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/sod/第06章-SQL-MAP技术深入/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

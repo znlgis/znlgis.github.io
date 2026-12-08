@@ -1073,13 +1073,3 @@ Orchestrator 的派发纪律同样体现这些原则：「Reference paths, don't
 > - [opencode.jsonc](https://github.com/znlgis/my-opencode-deepseek-config/blob/main/opencode/opencode.jsonc) — OpenCode 配置
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/my-opencode-deepseek-config/03-模型配置详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/my-opencode-deepseek-config/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/my-opencode-deepseek-config/05-Orchestrator路由机制深度解析/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

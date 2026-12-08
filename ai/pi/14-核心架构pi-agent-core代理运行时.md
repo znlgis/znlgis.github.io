@@ -1169,13 +1169,3 @@ const agent = createTestAgent({
 下一章：[第十五章：核心架构pi-tui终端UI库](https://znlgis.github.io/ai/pi/15-核心架构pi-tui终端UI库/) 将深入 Pi 的第三个核心包——`pi-tui`，揭开 Pi 那个无闪烁、保留滚动缓冲区、支持差异化渲染的终端 UI 框架的设计秘密。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/pi/13-核心架构pi-ai统一LLM-API层/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/pi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/pi/15-核心架构pi-tui终端UI库/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

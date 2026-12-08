@@ -624,12 +624,3 @@ Console.WriteLine($"几何数量: {multiPolygon.NumGeometries}");
 **下一章预告**：第02章将详细介绍开发环境配置和项目创建，包括 Visual Studio 和 VS Code 的配置方法。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/NetTopologySuite/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/NetTopologySuite/第02章-环境配置与项目创建/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

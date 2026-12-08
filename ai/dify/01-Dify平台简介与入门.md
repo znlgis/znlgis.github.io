@@ -396,12 +396,3 @@ Dify 采用现代化的微服务架构，主要组件包括：
 **下一章预告**：第二章将详细介绍 Dify 的部署方式和环境配置，包括 Docker Compose 部署、本地源码部署以及各种云服务选项。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/dify/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/dify/02-Dify平台部署与环境配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

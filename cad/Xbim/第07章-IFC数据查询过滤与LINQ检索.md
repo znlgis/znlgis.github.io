@@ -283,13 +283,3 @@ var spaceByElement = model.Instances.OfType<IIfcRelContainedInSpatialStructure>(
 下一章我们从"读"切到"写"：如何用 Xbim 创建合法、合规、可被其他软件读懂的 IFC 实体。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/第06章-IFC模型读取解析与STEPXMLZip序列化/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第08章-IFC模型创建编辑与事务管理/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

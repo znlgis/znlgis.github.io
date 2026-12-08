@@ -449,10 +449,3 @@ PSV 的核心渲染能力完全依赖 Three.js，要深入理解 PSV 的内部�
 4. **学习路线**：针对不同背景的读者提供了三条推荐路径，可以根据自身需求灵活选择
 
 从下一章开始，我们将进入真正的动手环节——搭建开发环境，写出第一个全景应用，并看到 360° 全景图在浏览器中旋转起来的那一刻。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/Photo-Sphere-Viewer/" class="chapter-nav__dir">← 目录</a>
-  <a href="https://znlgis.github.io/3d/Photo-Sphere-Viewer/第02章-环境搭建与第一个全景应用/" class="chapter-nav__next">下一章 →</a>
-</div>

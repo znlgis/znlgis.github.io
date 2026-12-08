@@ -62,11 +62,3 @@ title: 附录D 多测合一成果数据字典设计建议
 2. **每个面积字段配套一个“计算依据”字段**，记录所依据的标准号与条款；
 
 3. **跨口径差值另设字段并说明原因**，如 `AREA_DIFF_NOTE`。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录C-主要政策与法规文件清单/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录E-成果质检规则清单/" class="chapter-nav__next">下一章 →</a>
-</div>

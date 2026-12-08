@@ -417,13 +417,3 @@ JTS 提供了丰富的距离度量工具：
 - [Fréchet Distance - Wikipedia](https://en.wikipedia.org/wiki/Fr%C3%A9chet_distance)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2017-Precision-Model-Robustness/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2015-Evenly-Distributed-Random-Points/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

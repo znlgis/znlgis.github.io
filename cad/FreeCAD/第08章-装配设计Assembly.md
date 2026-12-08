@@ -217,13 +217,3 @@ Assembly 工作台对外部零件采用链接引用。如果修改了外部零�
 当装配体包含几十个以上零件时，可在菜单 **视图 → 显示模式** 中选择"简易表示"（Simplified representation），降低图形负载。对于暂不编辑的零部件，右键 → "冻结"可将其排除在重计算之外。标准件（螺栓、垫圈）使用简化模型（去除螺纹和倒角）能显著提升性能。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/FreeCAD/第07章-参数化表达式与Spreadsheet/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/第09章-工程图TechDraw/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

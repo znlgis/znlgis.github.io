@@ -265,11 +265,3 @@ curl -s -X POST "https://earth-search.aws.element84.com/v1/search" \
 | `fields.include` 要精确到 `assets.x.href` | 只写 `assets` 会带全对象 |
 
 下一章处理"出图之后"：这些瓦片怎么被 CDN 缓存、缓存键怎么设计才不会被参数污染、签名地址与 token 该放在哪一层。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第15章-MosaicJSON与影像镶嵌/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第17章-瓦片缓存CDN与鉴权/" class="chapter-nav__next">下一章 →</a>
-</div>

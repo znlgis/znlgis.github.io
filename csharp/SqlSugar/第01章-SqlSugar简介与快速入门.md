@@ -553,12 +553,3 @@ SqlSugar提供商业技术支持服务：
 下一章：[第二章：环境配置与项目集成](https://znlgis.github.io/csharp/SqlSugar/第02章-环境配置与项目集成/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/SqlSugar/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第02章-环境配置与项目集成/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

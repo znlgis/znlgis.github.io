@@ -512,11 +512,3 @@ export default definePatternLevel(manifest);
 - 换表征门是真门：带 `scenario.symbols` 的变体逐条要过，只补块不声明规律会落 `pattern-transfer-failed`，通过多一枚 `transfer` 印章。
 
 下一章拆 `rule` 模板：程序块、执行轨迹与「同一程序要在变体地图上照样成立」。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/MathMindForge/第07章-六件思维工具与工具台/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/第09章-rule模板-程序化规则/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -731,13 +731,3 @@ OGC标准服务是GeoServer的核心功能，深入理解这些服务对于有�
 6. 比较WMS 1.1.1和1.3.0版本在坐标顺序上的差异。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/第03章-数据管理与发布/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/第05章-地图样式与SLD/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

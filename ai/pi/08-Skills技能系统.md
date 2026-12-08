@@ -1252,13 +1252,3 @@ pi --theme dracula
 {% endraw %}
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/pi/07-工具系统内置工具与权限控制/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/pi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/pi/09-Extensions扩展开发/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

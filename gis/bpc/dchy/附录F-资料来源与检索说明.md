@@ -115,10 +115,3 @@ title: 附录F 资料来源与检索说明
 4. **所有引用的地方精度指标与面积规则，均标注了“仅为该地方口径”**，不得泛化为全国统一要求。
 
 5. **本报告不涉及任何国家秘密、商业秘密与个人隐私信息。**
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录E-成果质检规则清单/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/" class="chapter-nav__dir">目录</a>
-</div>

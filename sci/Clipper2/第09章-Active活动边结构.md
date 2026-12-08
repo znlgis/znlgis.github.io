@@ -539,11 +539,3 @@ internal void DumpAEL()
 5. **顶点信息**：`vertexTop`、`localMin`、`isLeftBound`
 
 理解 Active 的结构和操作是理解 Clipper2 扫描线算法的关键。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第08章-ClipperBase基类详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第10章-Vertex与LocalMinima/" class="chapter-nav__next">下一章 →</a>
-</div>

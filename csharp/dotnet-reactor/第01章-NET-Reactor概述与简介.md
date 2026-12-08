@@ -512,12 +512,3 @@ title: 第01章 .NET Reactor概述与简介
 **下一章预告**：在第二章中，我们将详细讲解如何安装和配置 .NET Reactor，包括系统要求、许可证激活和开发环境集成。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/dotnet-reactor/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/dotnet-reactor/第02章-安装与环境配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -102,13 +102,3 @@ Spreadsheet 是 FreeCAD 中组织参数的常用方式。典型步骤：
 - 文件中是否残留无用对象或实验对象。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/FreeCAD/第06章-Part工作台与几何内核/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/第08章-装配设计Assembly/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

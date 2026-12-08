@@ -164,13 +164,3 @@ plate_thickness = 4;
 3. **生成思维**：阵列、曲线、孔位、齿形都可以由列表和循环生成。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/openscad/第02章-安装环境与开发工作流/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/openscad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/openscad/第04章-参数变量函数模块作用域/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

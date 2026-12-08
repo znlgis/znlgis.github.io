@@ -273,12 +273,3 @@ public class UnionBenchmark {
 - [PostGIS ST_Union](https://postgis.net/docs/ST_Union.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2010-Random-Points-in-JTS/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-</div>
-
-<!-- /NAVIGATION -->

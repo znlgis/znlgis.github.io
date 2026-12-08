@@ -452,11 +452,3 @@ def build_and_verify(src: str, dst: str) -> None:
 | 常见坑 | strip 源、原地 update 破坏布局、JPEG 不支持 nodata 与 16 位 |
 
 下一章转到对象存储侧：HTTP Range 的语义、206 与 416 的边界、CDN 对 Range 的处理，以及浏览器跨域时那几个必须配的响应头。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第04章-开发环境与工具链搭建/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第06章-对象存储与HTTPRange访问/" class="chapter-nav__next">下一章 →</a>
-</div>

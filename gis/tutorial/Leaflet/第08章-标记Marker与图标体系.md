@@ -340,11 +340,3 @@ m.on('click', e => {
 | 旋转 | `rotation`（2.0 新增），旋转后无阴影；旧插件 `rotationAngle` 无效 |
 | 拖拽 | `draggable`（默认 `false`）+ `marker.dragging` 运行时开关；键盘可用方向键移动 |
 | 事件 | 默认 `bubblingPointerEvents: false`，与 Path 相反 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第07章-矢量图层与路径绘制/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第09章-弹窗Popup与工具提示/" class="chapter-nav__next">下一章 →</a>
-</div>

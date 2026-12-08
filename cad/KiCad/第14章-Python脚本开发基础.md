@@ -462,13 +462,3 @@ def safe_operation():
 通过本章学习，读者可以使用Python自动化KiCad操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/KiCad/第13章-高速电路设计/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/KiCad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/KiCad/第15章-Python插件开发实战/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

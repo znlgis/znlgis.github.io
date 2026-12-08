@@ -808,13 +808,3 @@ public class ModifyDocumentExample
 > **下一章预告**：第十一章将介绍Word段落与文本样式的高级设置，包括标题样式、编号列表、项目符号等。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第09章-Excel高级功能-合并单元格与冻结窗格/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第11章-Word段落与文本样式/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

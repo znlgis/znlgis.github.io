@@ -554,12 +554,3 @@ import { Timeline } from '@cesium/widgets';
 5. 访问 Sandcastle 官方示例，运行并理解一个基础示例。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/cesium/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/cesium/第02章-环境搭建与快速开始/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

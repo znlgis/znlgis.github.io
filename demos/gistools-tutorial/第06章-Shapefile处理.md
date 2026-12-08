@@ -568,13 +568,3 @@ for (WktFeature feature : layer.getFeatures()) {
 下一章将介绍GeoJSON格式的处理方法。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/demos/gistools-tutorial/第05章-空间计算操作/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/demos/gistools-tutorial/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/demos/gistools-tutorial/第07章-GeoJSON处理/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

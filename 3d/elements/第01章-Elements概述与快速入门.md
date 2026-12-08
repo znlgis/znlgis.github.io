@@ -433,10 +433,3 @@ using Elements.Serialization.glTF;     // Model.ToGlTF(), Model.ToGlb()
 | 第14章 | 组件化生成 | 可重用组件与放置规则 |
 | 第15章 | Schema 驱动开发 | 自定义元素类型与代码生成 |
 | 第16章 | 实战案例 | 综合建筑建模项目 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/elements/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/elements/第02章-核心概念Element与Model/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -190,12 +190,3 @@ class Program
 下一章我们将动手搭建开发环境，把 `XbimEssentials` 与 `XbimGeometry` 仓库克隆到本地、成功编译并运行第一个示例。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第02章-开发环境搭建源码获取与编译/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -42,11 +42,3 @@ title: 附录D 缩略语对照
 | CIM | City Information Modeling | 城市信息模型 |
 | AI | Artificial Intelligence | 人工智能 |
 | GIS Unit | — | 应急指挥体系中的地理信息单元 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yingji/附录C-主要政策文件与法律法规/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/附录E-资料来源与使用说明/" class="chapter-nav__next">下一章 →</a>
-</div>

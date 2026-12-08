@@ -339,13 +339,3 @@ const onDown = (pointer: Phaser.Input.Pointer): void => {
 下一章进入平台层：存档、音频与运行环境适配 —— 讲清楚「游戏不碰环境」这条铁律背后的实现，以及静音、家长页、休息提醒是怎么接到同一个状态上的。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/CHAGS/第07章-玩法模板库详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/CHAGS/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/CHAGS/第09章-平台适配层与音频实现/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -628,11 +628,3 @@ docker-compose up -d --scale ruoyi-system=3
 6. **常用命令**：Docker和Docker Compose操作命令
 
 掌握Docker部署可以实现快速、一致的部署环境，是现代化运维的必备技能。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/RuoYi-Cloud/第12章-数据库设计与管理/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/RuoYi-Cloud/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/RuoYi-Cloud/第14章-二次开发指南/" class="chapter-nav__next">下一章 →</a>
-</div>

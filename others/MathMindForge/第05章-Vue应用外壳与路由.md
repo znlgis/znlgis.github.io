@@ -516,11 +516,3 @@ Vue 不 `await` 生命周期钩子，所以「async 钩子」只是把工作排�
 - 卸载是同步的六件事：计时器、订阅、生命周期回调、调试桥回调、状态置空、DOM 清理；`onBeforeUnmount` 不能 async。
 
 下一章进入外壳背后真正的内容层：20 关的摘要与详情为什么分成两半、zod 为什么只在构建期跑、双语为什么写成内联字段。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/MathMindForge/第04章-核心契约-动作驱动运行时/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/第06章-内容数据模型与双语JSON/" class="chapter-nav__next">下一章 →</a>
-</div>

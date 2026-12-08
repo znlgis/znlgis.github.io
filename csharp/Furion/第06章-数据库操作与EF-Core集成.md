@@ -1033,11 +1033,3 @@ public class PerformanceService : IDynamicApiController
 | 缓存 | 对热点数据使用缓存，减少数据库压力 |
 | `AsSplitQuery()` | 多 Include 时使用拆分查询 |
 | 原生 SQL | 复杂查询考虑使用原生 SQL 提升性能 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/Furion/第05章-依赖注入与服务注册/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/Furion/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/Furion/第07章-数据验证与异常处理/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -153,13 +153,3 @@ rounded_plate();
 - 导出后是否在切片软件或网格检查工具中确认闭合？
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/openscad/第05章-基础几何与变换/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/openscad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/openscad/第07章-二维图形拉伸与投影/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

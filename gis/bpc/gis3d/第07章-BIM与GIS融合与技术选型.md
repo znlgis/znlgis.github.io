@@ -85,11 +85,3 @@ title: 第07章 BIM + GIS 融合与技术选型框架
 3. 给定场景：城市级平台、更新频繁、需通视与淹没分析、政务信创要求、团队以前端为主。按 2.6 节五问写出选型结论与两条风险。
 4. 为你的项目写一份 L3 语义贯通验收用例：给定一个构件 ID，应当能反查到哪些数据、以什么字段关联。
 5. 某方案称“选用开源引擎即满足信创要求”。请按 2.6 节列出需要补充核对的四类适配清单。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/第06章-三维重建的三条技术路线/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/第08章-业务地图与实景三维中国/" class="chapter-nav__next">下一章 →</a>
-</div>

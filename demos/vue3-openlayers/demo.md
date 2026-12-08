@@ -84,12 +84,3 @@ vite.config.js 里有两处配置值得一开始就加上。一是开发服务�
 工程能跑起来之后，先完成环境安装（见[基础软件环境安装](https://znlgis.github.io/demos/vue3-openlayers/docker/)），准备 PostGIS 和 GeoServer，再回来接地图数据。前端只拿到服务地址就能工作，先装环境可以避免边写边排查服务问题。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/docker/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/" class="chapter-nav__dir">目录</a>
-</div>
-
-<!-- /NAVIGATION -->

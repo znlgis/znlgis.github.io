@@ -3097,13 +3097,3 @@ curl -I https://blog.example.com
 十六个技能虽然在领域上彼此独立，但在实际项目中常常组合使用——一个完整的 GIS 平台可能同时涉及 Go 后端（`go`）、微服务框架（`ruoyi-cloud`）、HTTPS 证书（`acme.sh`）和自动化测试（`robotgo-flow`）。理解每个技能的边界和能力，才能在需要时准确选择和组合它们。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/opengis-skills/08-AI与Agent技能详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/opengis-skills/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/opengis-skills/10-实战工作流组合/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

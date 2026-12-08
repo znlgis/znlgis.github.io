@@ -961,11 +961,3 @@ Console.WriteLine($"  PDF            : complete_plan.pdf");
 - **SVG/PDF**：基于模型剖切的二维平面图/立面图生成，支持轴网、尺寸标注和自定义元素渲染
 
 下一章将进入 Elements 的空间计算层——网格、拓扑图和自适应网格。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/elements/第09章-材质光照与渲染/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/elements/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/elements/第11章-空间数据结构网格拓扑与自适应网格/" class="chapter-nav__next">下一章 →</a>
-</div>

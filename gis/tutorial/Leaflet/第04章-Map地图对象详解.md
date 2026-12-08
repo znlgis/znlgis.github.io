@@ -367,11 +367,3 @@ map.stopLocate();   // 停止 watch
 | 坐标换算 | 给 pane 用 `latLngToLayerPoint`，判断可视区用 `latLngToContainerPoint` |
 | 事件改名 | mouse 系列 → pointer 系列，`keypress` → `keydown` |
 | 需要删地图时 | 单页应用切路由必须 `map.remove()` |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第03章-核心架构与设计哲学/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第05章-图层体系与图层控制/" class="chapter-nav__next">下一章 →</a>
-</div>

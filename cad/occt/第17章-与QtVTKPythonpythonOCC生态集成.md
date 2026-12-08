@@ -165,13 +165,3 @@ OCCT 与商业内核（Parasolid、ACIS、CGM）通过中性格式（STEP/IGES/J
 OCCT 的生态很丰富，选择正确组合可以让团队更快达成目标。下一章给出综合实战，把整个教程串成一个完整案例。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/第16章-性能优化并发与最佳实践/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第18章-二次开发实战与综合案例/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

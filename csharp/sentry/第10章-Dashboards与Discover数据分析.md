@@ -1283,13 +1283,3 @@ query_results = bulk_snuba_queries(
 12. 利用 `transform_alias_to_input_format=True` 时注意开销 —— 该选项会对每个聚合函数进行反向格式转换,仅在需要时开启。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/sentry/第09章-Releases与源码映射/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/sentry/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/sentry/第11章-Django应用结构与API层/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

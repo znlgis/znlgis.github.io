@@ -1671,13 +1671,3 @@ if __name__ == "__main__":
 下一章：[第十二章：容器化与安全沙箱](https://znlgis.github.io/ai/pi/12-容器化与安全沙箱/) 将探讨 Pi 的容器化与安全沙箱方案——当你不信任 Agent 的 YOLO 模式、或者需要在多租户环境中安全运行时，如何用 Docker、Gondolin 微 VM 和 OpenShell 策略沙箱来隔离 Pi 的运行环境。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/pi/10-Pi包管理与分发/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/pi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/pi/12-容器化与安全沙箱/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

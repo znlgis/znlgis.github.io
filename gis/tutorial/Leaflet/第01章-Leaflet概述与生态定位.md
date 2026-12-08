@@ -286,10 +286,3 @@ new TileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {maxZoom: 19}).a
 | 2.0 体积优势来自 tree-shaking | 含瓦片图层的地图 25.6 KB gzip，1.x 全量约 38 KB |
 | 插件是升级的最大风险点 | `extend()`/`initialize()`/`Class.__super__` 全被移除 |
 | 选版本看依赖链，不看新旧 | 无包袱选 2.0 beta；有老插件或旧浏览器选 1.9.4 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第02章-环境搭建与快速开始/" class="chapter-nav__next">下一章 →</a>
-</div>

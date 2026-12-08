@@ -383,11 +383,3 @@ done
 | 校验 | rio cogeo validate --strict，CI 必跑 |
 
 下一章把工具链装起来：GDAL、rio-cogeo、pystac、stac-fastapi、PostgreSQL 与 pgstac 的版本组合，以及国内网络环境下最容易卡住的几个点。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第02章-STAC规范与数据模型/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第04章-开发环境与工具链搭建/" class="chapter-nav__next">下一章 →</a>
-</div>

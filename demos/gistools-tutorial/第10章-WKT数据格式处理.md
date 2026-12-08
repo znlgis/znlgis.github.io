@@ -455,12 +455,3 @@ WKT作为GIS几何数据的标准文本表示格式，在数据格式转换中�
 - 正确处理WKT转换中的精度和效率问题
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/demos/gistools-tutorial/第09章-国土TXT格式/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/demos/gistools-tutorial/" class="chapter-nav__dir">目录</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -197,13 +197,3 @@ WinForms 与 WPF 的差异集中在宿主层，数据、样式、公式、导入
 第十九章将学习高级应用与扩展。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/ReoGrid/第17章-性能优化与最佳实践/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/ReoGrid/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/ReoGrid/第19章-高级应用与扩展/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

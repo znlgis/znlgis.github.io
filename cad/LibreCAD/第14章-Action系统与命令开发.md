@@ -1070,13 +1070,3 @@ void RS_ActionDrawTriangle::updateMouseButtonHints() {
 ---
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/LibreCAD/第13章-实体系统详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/LibreCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/LibreCAD/第15章-插件系统与开发实战/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

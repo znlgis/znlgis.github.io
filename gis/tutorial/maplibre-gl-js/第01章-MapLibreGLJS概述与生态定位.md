@@ -265,10 +265,3 @@ MapLibre 不是一个孤立仓库，它是"一套规范 + 多个渲染端"里的
 | 运行时默认 | 1 个 worker（Safari 最多 3），16 路并行图片请求，标注淡入淡出 300 ms |
 | 该选它 | 需要矢量瓦片样式化、平滑缩放、地形与 3D 建筑 |
 | 不该选它 | 需要 IE11/老浏览器、以 DOM 标记为主、需要任意投影 WMS、纯后端切图 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第02章-环境搭建与快速上手/" class="chapter-nav__next">下一章 →</a>
-</div>

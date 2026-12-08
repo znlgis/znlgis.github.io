@@ -135,13 +135,3 @@ RelateNG 代表了 JTS 空间关系计算的重大进步。它提供了更高效
 - [PostGIS DE-9IM 教程](https://postgis.net/workshops/postgis-intro/de9im.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2025-Fast-Detection-Narrow-Polygons/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2024-RelateNG-Performance/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

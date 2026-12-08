@@ -884,12 +884,3 @@ FxBricks使用CadQuery构建产品开发流水线，他们开源了CAD流程文�
 在下一章中，我们将深入学习CadQuery的Workplane和草图系统，这是进行复杂建模的基础。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/cadquery/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/cadquery/第02章-Workplane与草图系统/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -1311,11 +1311,3 @@ network.index = network.index.astype(str)
 - **性能**：欧氏 O(n log n)，网络 O(n·m log n)；稠密矩阵只在内部少数路径使用，公开函数走逐源行以省内存。
 
 下一章继续邻近图的进阶构造：固定半径图、Waxman 概率图与最小生成树，它们把"距离"换成"阈值""概率"与"最优连通"。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第12章-镶嵌与建筑空间单元/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第14章-邻近图进阶与Waxman图/" class="chapter-nav__next">下一章 →</a>
-</div>

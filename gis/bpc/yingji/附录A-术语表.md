@@ -47,11 +47,3 @@ title: 附录A 术语表
 | 拓扑 | Topology | 空间要素之间的邻接、连通、包含等关系 |
 | 分辨率 | Resolution | 空间数据可分辨的最小单元尺寸 |
 | 精度 | Accuracy | 空间数据与真实位置或属性的接近程度 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yingji/第20章-结论与建议/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/附录B-主要标准规范/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -118,13 +118,3 @@ FreeCAD API 很大，不建议死记。有效策略：
 - 用小宏验证每个 API。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/FreeCAD/第13章-FEM仿真分析/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/第15章-插件与自定义工作台开发/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

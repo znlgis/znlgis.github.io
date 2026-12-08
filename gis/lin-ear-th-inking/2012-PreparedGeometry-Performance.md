@@ -304,13 +304,3 @@ PreparedGeometry 是 JTS 中用于优化空间谓词性能的关键工具：
 - [GeoTools DE-9IM 文档](https://docs.geotools.org/maintenance/userguide/library/jts/dim9.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2012-FOSS4G-NA-Review/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2011-Java-Reheated-OSCON/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

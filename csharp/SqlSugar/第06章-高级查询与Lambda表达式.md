@@ -1367,13 +1367,3 @@ public class UserWithOrdersDto
 通过本章的学习,你应该能够构建复杂的数据库查询,并能够根据实际需求进行性能优化。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第05章-基础CRUD操作/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第07章-多表联查与导航属性/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

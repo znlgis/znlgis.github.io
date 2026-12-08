@@ -786,13 +786,3 @@ writableLayer.DataHasChanged();
 5. 比较不同平台 MapControl 的实现差异。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/Mapsui/第03章-核心架构与组件设计/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Mapsui/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Mapsui/第05章-图层系统详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

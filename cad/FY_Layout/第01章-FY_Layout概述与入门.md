@@ -351,12 +351,3 @@ public class LayoutCmds
 下一章我们将详细介绍开发环境的搭建和项目配置。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/FY_Layout/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/FY_Layout/第02章-开发环境搭建与项目配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

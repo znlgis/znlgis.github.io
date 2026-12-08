@@ -308,12 +308,3 @@ Console.WriteLine("Word文档创建成功！");
 > **下一章预告**：第二章将详细介绍NPOI的环境搭建和项目配置，包括NuGet包安装、版本选择建议和基础项目结构。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第02章-环境搭建与项目配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

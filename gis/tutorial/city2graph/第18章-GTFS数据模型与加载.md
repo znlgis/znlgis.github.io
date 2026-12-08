@@ -1851,10 +1851,3 @@ GTFS 的学习曲线不在语法，而在"思维方式"的转换。传统表格�
 第三，看到数据异常时，先分清是"表缺失""列缺失""值非法"还是"引用悬空"。这四类问题的排查路径完全不同：表缺失看 zip 内容，列缺失看 `DESCRIBE`，值非法看 `try_cast` 的结果，引用悬空看外键集合差。
 
 这三种思维方式建立起来之后，GTFS 就不再是"一堆难读的 CSV"，而是一个关系清晰、可自由查询的数据库。第 19 章的所有分析，都建立在这个基础上。
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第17章-流动性与OD矩阵建图/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第19章-出行时间图与OD对/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -268,13 +268,3 @@ JTS TestBuilder 是一个不可或缺的工具：
 - [Eclipse Newsletter - JTS TestBuilder](https://www.eclipse.org/community/eclipse_newsletter/2018/december/jts.php)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2019-JTS-Design-Principles/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2018-Shapefiles-Good-Bad-Ugly/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

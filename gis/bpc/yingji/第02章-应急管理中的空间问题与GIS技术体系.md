@@ -330,11 +330,3 @@ title: 第02章 应急管理中的空间问题与 GIS 技术体系
 4. 把“平台很卡”这一现象拆成峰值并发、数据体量、计算复杂度三类原因，各给两个可落地的缓解手段，并说明哪一类不能靠加服务器解决。
 5. 对照 ISO/TC 211、OGC 与 GB/T 35624、GB/T 35651 等标准，说明采用标准接口对“避免厂商锁定”的实际作用，并指出仅靠标准不能解决什么。
 6. 选择一个你熟悉的系统，用五种部署形态（本地、政务云、混合、边缘、离线）判断它当前是哪一种，写出它在“三断”条件下的失效点与降级方案。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yingji/第01章-导论应急管理为什么需要一张能救命的地图/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/第03章-应急管理业务全景与GIS应用地图/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -2320,13 +2320,3 @@ CoordinateReferenceSystem crs = coverage.getCoordinateReferenceSystem2D();
 下一章将进入 CAD 领域，详解 opengis-skills 仓库中 21 个 CAD 技能——从 Open CASCADE Technology 几何内核到 FreeCAD 参数化建模，从 KiCad PCB 设计到 Clipper2 多边形裁剪的全链路。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/opengis-skills/04-AI工具集成指南/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/opengis-skills/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/opengis-skills/06-CAD技能详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

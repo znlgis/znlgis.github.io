@@ -749,12 +749,3 @@ git checkout master
 **准备好了吗？让我们继续第二章的学习！**
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/ReoGrid/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/ReoGrid/第02章-环境配置与项目创建/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

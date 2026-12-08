@@ -121,11 +121,3 @@ S3DIS 上的公开数字集中在 mIoU 70%—76%、mAcc 78%—83%、OA 90%—92%
 4. 某项目必须在 2027 年上线“室外开放类别点云分类”。按 5.8 节表格写出你的替代方案与人工复核比例。
 5. 辨析：“只要模型够强，前置规划就可以省掉”。用 GRA 的消融设计与 UnivEARTH 的例外反驳，并指出反驳的边界。
 6. 挑一个你正在用的 GPU 加速库，按 cuSpatial 停更的教训写一份替换或自维护评估清单，至少三项判据。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/gisai/第06章-交互范式LLM与空间智能体的三种形态/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/gisai/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/gisai/第08章-市场结构产业基本盘供给过剩与全球口径/" class="chapter-nav__next">下一章 →</a>
-</div>

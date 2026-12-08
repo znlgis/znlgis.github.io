@@ -24,11 +24,3 @@ title: 附录C 主要政策文件
 | 2026 年 3 月 | 国民经济和社会发展第十五个五年规划纲要 | 全国人民代表大会 |
 | 2026 年 5 月 | 城市更新“十五五”规划 | 住房城乡建设部等 |
 | 2026 年 6 月 1 日施行 | 供水条例（国务院令第 831 号） | 国务院 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/附录B-主要标准规范/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/附录D-缩略语对照/" class="chapter-nav__next">下一章 →</a>
-</div>

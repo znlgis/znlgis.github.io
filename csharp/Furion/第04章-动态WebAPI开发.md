@@ -1386,13 +1386,3 @@ public class OptimizedService : IDynamicApiController
 > **下一章预告**：第五章将详细介绍Furion的依赖注入与服务注册机制，包括接口标记注入、构造函数注入、属性注入等多种注入方式。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/Furion/第03章-项目架构与核心设计/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/Furion/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/Furion/第05章-依赖注入与服务注册/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

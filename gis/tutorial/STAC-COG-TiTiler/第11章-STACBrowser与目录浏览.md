@@ -358,11 +358,3 @@ export default {
 | 部署 | 静态文件即可，与目录同域最省事 |
 
 到这里，从影像上云、编目、建服务到浏览的链路已经闭环。后面的章节进入渲染层：TiTiler 如何把 COG 变成瓦片，以及 STAC 元数据如何驱动动态渲染。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第10章-STACAPI检索与扩展/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第12章-TiTiler架构与部署/" class="chapter-nav__next">下一章 →</a>
-</div>

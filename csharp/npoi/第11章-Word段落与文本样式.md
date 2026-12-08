@@ -921,13 +921,3 @@ public class TechnicalDocumentExample
 > **下一章预告**：第十二章将介绍Word表格操作，包括表格的创建、样式设置和复杂表格的处理。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第10章-Word文档基础操作/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第12章-Word表格操作/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

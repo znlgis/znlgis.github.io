@@ -386,13 +386,3 @@ JTS 提供了在多边形内生成随机点的基础能力。根据应用需求�
 - [点密度图 - Esri 文档](https://developers.arcgis.com/documentation/mapping-and-location-services/data-visualization/data-driven-styles/dot-density/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2010-Single-Sided-Buffers-in-JTS/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2007-Fast-Polygon-Merging-Cascaded-Union/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -1669,13 +1669,3 @@ Extension 系统是 Pi 灵活性的核心来源。掌握了它，Pi 就不再只
 下一章：[第十章：Pi包管理与分发](https://znlgis.github.io/ai/pi/10-Pi包管理与分发/) 将学习如何通过 Pi Package 机制管理、分发和分享你的 Extensions、Skills、Prompt Templates 和 Themes。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/pi/08-Skills技能系统/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/pi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/pi/10-Pi包管理与分发/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

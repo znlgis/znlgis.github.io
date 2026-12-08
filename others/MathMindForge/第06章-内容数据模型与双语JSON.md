@@ -431,11 +431,3 @@ if (requireAll && missingTarget.length > 0) {
 - `tools[].titleKey` / `descriptionKey` 仍是必填元数据，但已从「关卡设置层的卡片标题」降级为「星图 / 日志 / 报告用的标签」——去卡片化没有删内容字段，改题面时必须中英同一次提交。
 
 下一章看这些内容声明的东西，怎么在界面上变成真正承载答案的输入。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/MathMindForge/第05章-Vue应用外壳与路由/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/MathMindForge/第07章-六件思维工具与工具台/" class="chapter-nav__next">下一章 →</a>
-</div>

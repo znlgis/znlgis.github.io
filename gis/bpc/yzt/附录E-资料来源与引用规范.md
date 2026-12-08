@@ -27,10 +27,3 @@ title: 附录E 资料来源与引用规范
 - **免责**：本教程为公开资料研究，不构成任何行政、法律或投资建议；引用具体政策条款时，以官方发布的现行文本为准。
 
 **接下来**：读到这里，正文与附录构成一个闭环：术语统一口径，标准与政策提供依据，数据口径保证可核验，来源规范说明可信度边界。回到[前言](https://znlgis.github.io/gis/bpc/yzt/前言/) 可以看到这五者如何被组织成六条基本判断。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yzt/附录D-数据口径与来源说明/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/" class="chapter-nav__dir">目录</a>
-</div>

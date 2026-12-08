@@ -980,11 +980,3 @@ public class PaymentService
 ```
 
 通过 Furion 的远程请求增强功能，可以极大简化微服务间的 HTTP 通信代码，提升代码的可读性和可维护性。结合拦截器、重试策略和日志记录，可以构建出健壮可靠的分布式系统。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/Furion/第12章-定时任务/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/Furion/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/Furion/第14章-对象映射/" class="chapter-nav__next">下一章 →</a>
-</div>

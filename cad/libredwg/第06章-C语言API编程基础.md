@@ -1006,13 +1006,3 @@ gcc -o dwg_info dwg_info.c -lredwg -lm
 **下一章预告**：[第07章 - DWG文件读取与解析](https://znlgis.github.io/cad/libredwg/第07章-DWG文件读取与解析/) - 深入学习DWG文件的读取和解析技术。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/libredwg/第05章-命令行工具详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/libredwg/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/libredwg/第07章-DWG文件读取与解析/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

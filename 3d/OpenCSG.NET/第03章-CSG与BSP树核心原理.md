@@ -178,11 +178,3 @@ OpenCSG.NET 的 `Tree.cs` 采用了来自 DotNetCsg 的**迭代式实现**：用
 - 每次布尔以 **Canonicalize（顶点/平面吸附）** 与 **Retesselate（共面合并）** 收尾，并用标志位做惰性缓存。
 
 下一章我们回到具体代码，逐一拆解构成这一切的**数学与几何基础类型**：`Vector3D`、`Matrix4x4`、`Plane`、`Polygon`、`Vertex`。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第02章-环境搭建与第一个程序/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第04章-数学与几何基础类型/" class="chapter-nav__next">下一章 →</a>
-</div>

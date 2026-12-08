@@ -370,12 +370,3 @@ StateGraph graph = new StateGraph(strategies)
 - **循环回边**配合业务退出条件与 `recursionLimit` 使用；**`NodeExecutionPolicy`** 提供超时、有限重试与阻塞隔离，重试之间状态干净、`taskId` 可作为幂等键；**Mermaid/PlantUML** 让图结构可评审、可回归。
 
 下一章要回答一个更底层的问题：这些节点、分支与循环在中断之后怎么接着跑？答案在状态序列化与 checkpoint 持久化。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第12章-Graph-Core快速入门/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第14章-状态序列化与Checkpoint持久化/" class="chapter-nav__next">下一章 →</a>
-</div>
-

@@ -381,13 +381,3 @@ OmO 不是用提示词去乞求模型守规矩，而是用 Hook + 工具权限�
 下一章我们会把命令、配置文件、模型回退等"高级配置参考"集中盘点一遍，作为速查手册。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/07-核心工具链/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/09-命令模型回退与配置参考/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

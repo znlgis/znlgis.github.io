@@ -416,12 +416,3 @@ GeoServer拥有活跃的开源社区，提供丰富的资源：
 5. 思考你所在的行业或领域，GeoServer可能有哪些应用场景？
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/第02章-GeoServer安装与配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

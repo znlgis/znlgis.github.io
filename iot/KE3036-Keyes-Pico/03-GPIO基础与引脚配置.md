@@ -400,13 +400,3 @@ led.blink(5)
 下一章将介绍 Keyes IO 扩展板的使用方法。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/02-MicroPython环境搭建/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/04-IO扩展板与传感器接线规范/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

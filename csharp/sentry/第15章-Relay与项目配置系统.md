@@ -1511,13 +1511,3 @@ relay.project_configs.post_v3.pending      # v3 端点标记为 pending 的配�
 理解 Relay 和项目配置系统，对于在生产环境中正确部署和调优 Sentry、以及排查事件丢失或配置不及时生效等问题至关重要。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/sentry/第14章-REST-API开发指南/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/sentry/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/sentry/第16章-前端架构与组件体系/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

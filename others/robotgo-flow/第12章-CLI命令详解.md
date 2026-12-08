@@ -204,13 +204,3 @@ robotgo-flow.exe run login.yaml
 本章我们系统梳理了 robotgo-flow CLI 的四个子命令：`run` 执行工作流（`--from` 从指定步骤恢复、`--debug` 每步截图、`--out` 指定截图目录，并在执行前收集 `inputs`）；`record` 交互式录制工作流；`capture` 交互式截取单个模板；`serve` 提供 JSON-Line 服务供 GUI 调用。同时介绍了 `version`/`help` 辅助命令、退出码机制与典型命令链。下一章，我们深入 `record` 录制器与 `capture` 截图工具的实战细节。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/robotgo-flow/第11章-人类行为模拟/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/robotgo-flow/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/robotgo-flow/第13章-交互式录制器与截图工具实战/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

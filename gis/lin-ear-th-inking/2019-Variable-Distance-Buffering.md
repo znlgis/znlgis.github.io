@@ -299,13 +299,3 @@ if (!result.isValid()) {
 - [Lin.ear th.inking 2019 年博客归档](https://lin-ear-th-inking.blogspot.com/2019/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2020-JTS-OverlayNG-Noding-Strategies/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2019-JTS-Design-Principles/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -95,11 +95,3 @@ title: 附录E 成果质检规则清单（建议）
 | QC-PRC-003 | 检查记录完整 | 过程检查、最终检查记录均存在 |
 | QC-PRC-004 | 密级已标注 | 成果密级字段非空 |
 | QC-PRC-005 | 人员资格 | 项目负责人具备相应资格 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录D-多测合一成果数据字典设计建议/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/dchy/附录F-资料来源与检索说明/" class="chapter-nav__next">下一章 →</a>
-</div>

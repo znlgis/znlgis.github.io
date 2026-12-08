@@ -347,13 +347,3 @@ console.log('prompt settled:', result)
 - **选型**：headless 适合一次性任务，Python SDK 适合 Python 嵌入，ACP 适合语言无关、多 session、程序化审批的 parent agent 场景。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第06章-Python-SDK编程接入/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第08章-Cordis插件范式入门/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

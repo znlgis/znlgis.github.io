@@ -770,13 +770,3 @@ public class UserEntity : BaseEntity
 > **下一章预告**：第五章将深入讲解OQL查询语言，包括基础查询、条件表达式、关联查询、分页等高级特性。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/sod/第03章-快速入门与环境配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/sod/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/sod/第05章-OQL查询语言详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

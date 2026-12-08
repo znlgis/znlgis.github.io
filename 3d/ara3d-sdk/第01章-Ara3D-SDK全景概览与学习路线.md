@@ -181,10 +181,3 @@ Ara3D.SDK  (net8.0-windows — 完整 Windows 技术栈)
 - 典型场景覆盖格式转换、参数化建模、BIM 数据平台、自定义查看器与 Revit 集成。
 
 下一章，我们将动手搭建开发环境、理解目标框架（`net8.0` vs `net8.0-windows`）的取舍，并写出第一个引用 Ara3D-SDK 的程序。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第02章-环境搭建NuGet包体系与第一个程序/" class="chapter-nav__next">下一章 →</a>
-</div>

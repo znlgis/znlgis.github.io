@@ -250,11 +250,3 @@ CIM 的技术构成在文件层面是清晰的：BIM 提供构件，GIS 提供�
 5. 今天就挑一个你手上的城市三维或 CIM 数据集，按 6.6.2 节三类数据的短板（倾斜摄影 mesh 没有对象、LOD1.3 有对象没有构件、BIM 有构件没有城市级编码）做一次语义体检，标出哪些图层能按对象查询、哪些只是连续三角网；同时写明它落在 6.5 节哪一个场景、卡在该场景的哪个交接点上，结论压缩到 200 字以内。
 
 ---
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/giscad/第05章-水利地下管网与公用事业-隐蔽空间的可计算化/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/第07章-其他行业与国际实践/" class="chapter-nav__next">下一章 →</a>
-</div>

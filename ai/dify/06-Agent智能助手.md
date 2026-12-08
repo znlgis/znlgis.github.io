@@ -701,13 +701,3 @@ else:
 **下一章预告**：第七章将介绍工具与插件系统，包括插件生态、自定义工具开发和最佳实践。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/dify/05-工作流编排/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/dify/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/dify/07-工具与插件系统/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -282,11 +282,3 @@ node -e "const {VectorTile}=require('@mapbox/vector-tile');const Pbf=require('pb
 | PMTiles 接入 | `new pmtiles.Protocol()` + `addProtocol('pmtiles', protocol.tile)` + `protocol.add(archive)` |
 | 运行期换源 | `setUrl()` / `setTiles()`，不需 remove/add |
 | 换事件 | 源数据质量差先 `map.on('error')`，再解瓦片核对 `source-layer` |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第12章-标记弹窗与自定义覆盖物/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第14章-三维地形天空与大气效果/" class="chapter-nav__next">下一章 →</a>
-</div>

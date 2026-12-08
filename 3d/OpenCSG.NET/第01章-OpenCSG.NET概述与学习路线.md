@@ -147,10 +147,3 @@ class Program
 - 它擅长参数化零件、3D 打印前处理、钢结构型材、服务端批量几何生成与**工程三视图出图**；不做网格编辑与 BREP 读写，圆柱体默认沿 Y 轴，布尔结果可能带 T 形接缝。
 
 下一章将带你**搭建开发环境、通过 NuGet 引用 OpenCSG.NET、看懂仓库结构，并运行你的第一个完整程序**。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/OpenCSG.NET/第02章-环境搭建与第一个程序/" class="chapter-nav__next">下一章 →</a>
-</div>

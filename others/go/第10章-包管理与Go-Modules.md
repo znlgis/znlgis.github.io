@@ -243,13 +243,3 @@ myproject/
 下一章我们将系统学习 Go 标准库。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/go/第09章-并发进阶-sync包与并发控制/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/go/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/go/第11章-标准库详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

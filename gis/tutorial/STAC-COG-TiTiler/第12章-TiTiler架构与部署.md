@@ -263,11 +263,3 @@ FastAPI 路由匹配
 | rasterio wheel 下 `GDAL_DATA`/`PROJ_LIB` 必须清空 | 官方 performance_tuning 文档 |
 
 下一章把 `/cog` 这组端点逐个拆开，说明每个 query 参数背后的 rio-tiler 调用和返回结构。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第11章-STACBrowser与目录浏览/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第13章-TiTilerAPI与瓦片服务/" class="chapter-nav__next">下一章 →</a>
-</div>

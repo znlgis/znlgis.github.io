@@ -380,13 +380,3 @@ lcd.print(" Pico")
 下一章将学习舵机与电机控制。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/21-超声波测距系统/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/23-舵机与电机控制/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

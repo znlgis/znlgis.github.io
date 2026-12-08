@@ -703,11 +703,3 @@ clipper.Execute(ClipType.Union, FillRule.NonZero, union);
 5. **Z 坐标支持**：通过 ZCallback 处理 Z 值
 
 掌握 `Clipper64` 的使用和实现原理是使用 Clipper2 的关键。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第11章-OutRec与OutPt输出结构/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第13章-ClipperD浮点裁剪类/" class="chapter-nav__next">下一章 →</a>
-</div>

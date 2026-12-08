@@ -413,13 +413,3 @@ Atlas 主要通过 `/start-work` 进入。你不需要手动切 Atlas——`/sta
 下一章我们将进入 **Category 与 Skill 系统**——理解 OmO 是怎么把"模型 + 工具 + 领域知识"打包成一个可重用单元的。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/04-智能体全景详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/oh-my-openagent/06-Category与Skill系统/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

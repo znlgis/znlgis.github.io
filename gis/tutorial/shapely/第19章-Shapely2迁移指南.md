@@ -587,13 +587,3 @@ Shapely 2.0 迁移的核心要点：
 - 参考官方迁移文档获取最新信息
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第18章-与第三方库集成/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第20章-实战案例与最佳实践/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

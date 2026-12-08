@@ -120,13 +120,3 @@ Alpha Shapes 为 JTS 用户提供了一种强大且灵活的方式来生成紧�
 - [JTS GitHub 仓库](https://github.com/locationtech/jts)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2024-RelateNG-Performance/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2023-Simplifying-Polygonal-Coverages/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

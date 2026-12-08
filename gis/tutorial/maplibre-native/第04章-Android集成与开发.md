@@ -275,11 +275,3 @@ map.addOnMapClickListener { latLng ->
 | 相机 | `cameraPosition` 瞬时、`animateCamera` 动画带 `CancelableCallback` |
 | 只读地图 | `uiSettings.setAllGesturesEnabled(false)` |
 | 注解 vs 图层 | 少量交互用注解，大量要素用 GeoJSON source |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/第03章-构建系统与环境搭建/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/第05章-iOS与macOS集成与开发/" class="chapter-nav__next">下一章 →</a>
-</div>

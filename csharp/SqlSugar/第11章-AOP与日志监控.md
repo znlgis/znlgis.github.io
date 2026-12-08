@@ -1143,13 +1143,3 @@ public class AuditLog
 通过本章的学习，您应该能够构建可监控、可审计的数据访问层，为系统的运维和问题排查提供强有力的支持。在下一章中，我们将学习SqlSugar的DbFirst与代码生成功能。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第10章-分表分库与多租户/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/SqlSugar/第12章-DbFirst与代码生成/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

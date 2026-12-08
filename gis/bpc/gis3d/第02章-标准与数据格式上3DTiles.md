@@ -102,11 +102,3 @@ title: 第02章 标准与数据格式（上）：3D Tiles 与关键标准
 3. 某项目要做城市级建筑语义查询，在 CityGML 与 CityJSON 之间选编码。请按 2.1.2 节给出选择与配套工具链建议，并说明压缩量依据。
 4. 取一份你手头的点云成果，确认其 PDRF 编号；若不在 6/7/8 之列，写出转 COPC 之前需要处理的步骤。
 5. 辨析：“IFC 和 CityGML 功能重叠，选一个就行。”用 2.1.2 节的分工表判断这句话的问题，并说明实践中两者如何并存。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/第01章-三维GIS要解决什么问题/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/第03章-标准与数据格式下点云与坐标/" class="chapter-nav__next">下一章 →</a>
-</div>

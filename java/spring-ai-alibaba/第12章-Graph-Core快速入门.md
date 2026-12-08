@@ -788,11 +788,3 @@ compile 之前框架会做一轮结构校验（StateGraph.validateGraph），把
 一个建议：把你手上某个真实的 if-else 流程，改写成三到五个节点的图，跑通 invoke，再用 getGraph 导出 Mermaid 看一眼结构。做完这一步，Graph 就不再是抽象概念，而是你能随手用的工具。
 
 下一章进入 Graph Core 的进阶特性：并行分支与汇聚、子图、循环与递归控制、生命周期监听与图导出细节。这些能力决定了图能不能承载真正复杂的业务编排。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第11章-人机协同与工具权限/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第13章-Graph-Core进阶特性/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -220,13 +220,3 @@ public void readGdbDs(String gisPath){
 FileGDB 的读写骨架就是“注册驱动、设 UTF-8、打开数据源、取图层、遍历要素”。把释放数据源、按字段名取属性这两件事做对，大部分问题都能避开。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/basic/data/GeoJSON代码示例/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/basic/data/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/basic/data/PostGIS数据库操作简介/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

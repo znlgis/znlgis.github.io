@@ -1370,12 +1370,3 @@ for n in (1_000, 10_000, 100_000):
 ---
 
 > 下一章进入 PyTorch Geometric：同样是「表 → 图对象」，但节点索引会变成张量行号，边索引会变成 `edge_index`，异构图会拆成 `HeteroData` 的多组存储。本章的元数据约定（`_original_index`、`edge_type`、`GraphMetadata`）会在下一章以 `node_mappings`、`edge_index_values` 的形式再次出现。
-
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第05章-数据获取与OvertureMaps/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第07章-PyTorchGeometric转换与异构图/" class="chapter-nav__next">下一章 →</a>
-</div>

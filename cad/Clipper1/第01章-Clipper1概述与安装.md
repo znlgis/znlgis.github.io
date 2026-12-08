@@ -846,12 +846,3 @@ Clipper1 拥有完善的官方文档：
 在下一章中，我们将深入学习 Clipper1 的核心数据结构，包括 IntPoint、Path、Paths、PolyTree 等，这些是理解和使用 Clipper1 的基础。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Clipper1/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Clipper1/第02章-核心数据结构/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

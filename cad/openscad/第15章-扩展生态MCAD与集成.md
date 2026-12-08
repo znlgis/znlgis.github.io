@@ -110,13 +110,3 @@ OpenSCAD 可以做生成式几何，但不等于优化器。若需要拓扑优�
 - 非程序用户是否有足够说明修改参数？
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/openscad/第14章-构建测试调试与贡献/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/openscad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/openscad/第16章-常见问题与最佳实践/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

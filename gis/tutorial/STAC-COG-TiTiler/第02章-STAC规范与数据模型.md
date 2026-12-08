@@ -406,11 +406,3 @@ validate_all 的签名是 validate_all(max_items=None, recursive=True)。大目�
 | 常见坑 | geometry 与 bbox 互斥、时间必须 UTC、末尾斜杠有语义 |
 
 下一章转向像素侧：COG 的内部结构，以及 OGC 21-026 的每一条硬约束对应的实际字节布局。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第01章-影像云原生全景与架构定位/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第03章-COG云优化GeoTIFF原理/" class="chapter-nav__next">下一章 →</a>
-</div>

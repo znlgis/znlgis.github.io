@@ -101,11 +101,3 @@ title: 第09章 CIM、数字孪生水利与自然资源城市治理
 3. 某市要做城市生命线安全工程且预算有限。按 3.6 节给出优先建设的三个子系统与理由。
 4. 为你所在城市的自然资源审批流程画一条现状流程，标出三维能力可以嵌入的两个节点。
 5. 用 3.5 节判断：一个验收后一年内日活低于 10 人的三维审查系统，问题更可能出在技术还是流程，给出验证方法。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/第08章-业务地图与实景三维中国/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/gis3d/第10章-电力能源建筑施工与交通低空/" class="chapter-nav__next">下一章 →</a>
-</div>

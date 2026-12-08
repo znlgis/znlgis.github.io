@@ -1349,13 +1349,3 @@ while True:
 通过 API，可以将 BillionMail 的强大功能无缝集成到任何应用中，实现自动化的邮件营销和通知系统。在下一章中，我们将探讨如何进行高级功能配置和性能优化。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/BillionMail/第06章-邮件营销功能实战/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/BillionMail/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/BillionMail/第08章-高级功能与性能优化/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

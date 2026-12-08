@@ -222,13 +222,3 @@ import org.geotools.referencing.CRS;
 - [JVM 语言](https://en.wikipedia.org/wiki/List_of_JVM_languages)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2012-PreparedGeometry-Performance/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2017-Precision-Model-Robustness/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

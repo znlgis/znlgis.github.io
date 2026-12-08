@@ -168,13 +168,3 @@ for (int i = 0; i < 6; ++i) {
 掌握 BuilderAPI 与 PrimAPI 后，你已经能造出大部分零件的“雏形”。下一章我们进入 CAD 内核最受关注的话题：布尔运算与高级建模。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/occt/第06章-建模数据与几何表达ModelingData/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/occt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/occt/第08章-布尔运算与高级建模BOPAlgoBRepAlgoAPI/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

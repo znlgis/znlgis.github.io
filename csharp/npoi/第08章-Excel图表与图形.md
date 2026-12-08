@@ -894,13 +894,3 @@ public class SalesReportWithChartExample
 > **下一章预告**：第九章将介绍Excel高级功能，包括合并单元格、冻结窗格、筛选、排序等操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第07章-Excel数据验证与保护/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第09章-Excel高级功能-合并单元格与冻结窗格/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -62,13 +62,3 @@ OpenLayers中的Formats主要用于处理地理空间数据的读写和解析，
 [官方地址](https://openlayers.org/3rd-party/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/OpenLayers简介/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/preparation/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -274,11 +274,3 @@ Actor 层（`src/mln/actor/`）用 `Mailbox` + `ActorRef` 把"对象必须在自
 | 样式 | `Parser::parse()` 产出 source/layer/sprite/glyph/light/globalState，引用环用 stack 检测 |
 | 后端 | `RendererBackend` 四个纯虚函数，`BackendScope` 管上下文生命周期 |
 | 线程 | `Scheduler` 三档 + `RunLoop` + actor/mailbox，core 不直接创建线程 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/第17章-测试CI与贡献流程/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/第19章-平台适配与移植指南/" class="chapter-nav__next">下一章 →</a>
-</div>

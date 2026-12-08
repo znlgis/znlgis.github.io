@@ -119,13 +119,3 @@ comment on column test_layer.test is '测试字段';
 ```
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/basic/data/FileGDB代码示例/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/basic/data/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/basic/data/PostGIS代码操作简介/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

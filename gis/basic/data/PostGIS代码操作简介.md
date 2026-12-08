@@ -111,12 +111,3 @@ PostGIS提供了两种主要的空间数据类型：`GEOMETRY`和`GEOGRAPHY`。�
 在选择使用`GEOMETRY`还是`GEOGRAPHY`时，你应该根据你的具体需求和数据来决定。如果你需要处理全球数据，并且需要准确的距离和面积计算，那么`GEOGRAPHY`可能是更好的选择。如果你需要处理本地或区域数据，或者需要使用更多的空间函数，那么`GEOMETRY`可能是更好的选择。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/basic/data/PostGIS数据库操作简介/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/basic/data/" class="chapter-nav__dir">目录</a>
-</div>
-
-<!-- /NAVIGATION -->

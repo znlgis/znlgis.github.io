@@ -286,13 +286,3 @@ for n := range square(gen(2, 3, 4)) {
 下一章我们将学习并发进阶内容：`sync` 包提供的传统同步原语及更多并发控制工具。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/go/第07章-错误处理机制/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/go/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/go/第09章-并发进阶-sync包与并发控制/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

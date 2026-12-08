@@ -387,13 +387,3 @@ pipeline:
 **导航**：[← 第三章：快速上手](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第03章-快速上手/) ｜ [第五章：变量与步骤引用 →](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第05章-变量与步骤引用/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第03章-快速上手/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第05章-变量与步骤引用/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

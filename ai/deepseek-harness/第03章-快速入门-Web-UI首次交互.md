@@ -355,13 +355,3 @@ session log 是贯穿后续章节的重要概念，这里先给一句话预告�
 > 下一步：[第四章：模型配置与供应商体系](https://znlgis.github.io/ai/deepseek-harness/第04章-模型配置与供应商体系/)深入配置自定义端点、视觉模型与排障。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第02章-安装与环境配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第04章-模型配置与供应商体系/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

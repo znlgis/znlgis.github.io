@@ -628,11 +628,3 @@ ClipperBase 是 Clipper 的基础架构类：
 5. **精度控制**：自动检测并切换到高精度模式
 
 理解 ClipperBase 的实现对于深入理解 Clipper 的工作原理至关重要。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper1/第05章-Int128高精度运算/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper1/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper1/第07章-TEdge边缘结构/" class="chapter-nav__next">下一章 →</a>
-</div>

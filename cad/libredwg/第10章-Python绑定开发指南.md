@@ -962,13 +962,3 @@ if __name__ == '__main__':
 **下一章预告**：[第11章 - 实体与对象操作详解](https://znlgis.github.io/cad/libredwg/第11章-实体与对象操作详解/) - 深入学习各种实体和对象的操作方法。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/libredwg/第09章-格式转换实战/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/libredwg/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/libredwg/第11章-实体与对象操作详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

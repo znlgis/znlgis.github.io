@@ -741,13 +741,3 @@ public class ComplexTableExample
 > **下一章预告**：第十三章将介绍Word图片与多媒体操作，包括图片的插入、调整和定位。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第11章-Word段落与文本样式/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第13章-Word图片与多媒体/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -236,13 +236,3 @@ Open BIM 不只是"会读 .ifc"——还包括：
 通过 Xbim，你可以在 .NET 单一技术栈内覆盖以上所有标准。下一章我们做综合实战，把 16 章所学串起来。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/第14章-COBie数据交换与XbimCobieExpress/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第16章-综合实战构建IFC处理与BIM应用/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

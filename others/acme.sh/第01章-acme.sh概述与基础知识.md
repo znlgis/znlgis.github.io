@@ -333,12 +333,3 @@ www.example.org   ""         n/a                  LetsEncrypt 2024-02-01T10:00:0
 下一章将介绍 acme.sh 的安装方法和初始配置。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/acme.sh/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/acme.sh/第02章-安装与快速入门/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

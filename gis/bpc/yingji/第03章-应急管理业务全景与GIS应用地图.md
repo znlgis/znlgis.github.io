@@ -344,11 +344,3 @@ title: 第03章 应急管理业务全景与 GIS 应用地图
 4. 针对“大型活动安保”场景，画出从人群密度监测到分区管控的空间分析链，标出每一环需要的数据与责任人。
 5. 本章说“业务域之间的能力可以复用、数据必须共享”。请举一个反例，说明按“一个业务一个系统”建设导致的重复投入，并给出复用方案。
 6. 选一个业务动作，写出它的空间需求清单，并判断它当前落在哪一级成熟度、提升一级需要补哪三件事。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yingji/第02章-应急管理中的空间问题与GIS技术体系/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/第04章-地震与地质灾害中的GIS/" class="chapter-nav__next">下一章 →</a>
-</div>

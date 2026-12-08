@@ -497,13 +497,3 @@ export function starsForSession(session: SessionState): Stars {
 下一章离开画面，去看那几个模板一直在调用、却完全不属于 Phaser 的东西：`ctx.services` 背后的平台适配层与音频实现。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/BambooBuddy/第07章-玩法模板库详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/BambooBuddy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/BambooBuddy/第09章-平台适配层与音频实现/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

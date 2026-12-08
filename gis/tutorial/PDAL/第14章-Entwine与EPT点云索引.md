@@ -256,11 +256,3 @@ addon 的数据与 EPT 主体分开存放，所以写 addon **不需要对 EPT �
 | 并发 | `requests` 默认 15，最小 4 |
 | 增量属性 | `writers.ept_addon` 写、`readers.ept` 的 `addons` 读，两侧键值方向相反 |
 | 已知限制 | `forward` 不适用于 EPT；`origin` 的 summary 点数是上限 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第13章-C++开发与自定义Stage/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第15章-点云分割聚类与特征提取/" class="chapter-nav__next">下一章 →</a>
-</div>

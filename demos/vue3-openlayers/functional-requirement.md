@@ -63,13 +63,3 @@ title: 功能需求
 树状管理各种地图服务，包括添加、删除、修改、查看等操作。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/preparation/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/demos/vue3-openlayers/docker/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

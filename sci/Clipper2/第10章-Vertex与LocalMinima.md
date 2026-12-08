@@ -577,11 +577,3 @@ internal void DumpMinimaList()
    - 极小值排序和迭代
 
 理解这些结构是理解 Clipper2 扫描线算法执行过程的基础。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第09章-Active活动边结构/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第11章-OutRec与OutPt输出结构/" class="chapter-nav__next">下一章 →</a>
-</div>

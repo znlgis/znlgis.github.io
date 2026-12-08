@@ -586,13 +586,3 @@ SharpMap 在 Web 场景里最大的限制是渲染性能。它适合中小数据
 **下一章预告**：第15章将介绍扩展开发与插件集成。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/SharpMap/第13章-WPF桌面应用开发/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/SharpMap/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/SharpMap/第15章-扩展开发与插件集成/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -262,12 +262,3 @@ BOOTSEL 按钮用于进入固件烧录模式：
 下一章将介绍 MicroPython 开发环境的搭建。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/02-MicroPython环境搭建/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

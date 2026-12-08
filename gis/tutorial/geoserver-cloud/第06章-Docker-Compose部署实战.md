@@ -1003,13 +1003,3 @@ docker compose exec wms env | grep -i pgconfig
 5. 监控系统应该关注哪些关键指标来评估 GeoServer Cloud 的健康状态？
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-cloud/第05章-安全配置与认证/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-cloud/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-cloud/第07章-Kubernetes部署实战/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -729,13 +729,3 @@ Page({
 **下一章预告**：第十章将介绍最佳实践与进阶技巧，包括提示词工程、性能优化和企业级部署方案。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/dify/08-模型接入与配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/dify/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/dify/10-最佳实践与进阶技巧/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

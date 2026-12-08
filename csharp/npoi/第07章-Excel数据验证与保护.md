@@ -759,13 +759,3 @@ public class DataEntryTemplateExample
 > **下一章预告**：第八章将介绍Excel图表与图形功能，包括各种类型图表的创建、图片插入和形状绘制。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/npoi/第06章-Excel公式与函数/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/npoi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/npoi/第08章-Excel图表与图形/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -82,10 +82,3 @@ title: 附录E 资料来源与使用说明
 | 国际资料 | ISO、OGC、欧盟哥白尼 EMS、联合国 OCHA、FEMA | 国际标准与应急地理信息实践参照 |
 
 说明：本清单为类别性归纳，具体来源已在正文相应位置标注。因篇幅所限，未逐一列出全部网页链接；如需核查具体数据，可依据正文标注的来源与时点回溯原始发布。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yingji/附录D-缩略语对照/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/" class="chapter-nav__dir">目录</a>
-</div>

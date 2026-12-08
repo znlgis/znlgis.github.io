@@ -356,11 +356,3 @@ writer 侧还有两个把 pipeline 写进数据的选项：
 | 多视图 | `#` 占位符逐个写文件；无 `#` 则合并成一份 |
 | 通用选项 | `where` 表达式 + `where_merge`（`auto` 默认） |
 | 序列化 | `--pipeline`（构造的）vs `--pipeline-serialization`（实跑的） |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第04章-命令行工具与日常操作/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第06章-Readers读取器详解/" class="chapter-nav__next">下一章 →</a>
-</div>

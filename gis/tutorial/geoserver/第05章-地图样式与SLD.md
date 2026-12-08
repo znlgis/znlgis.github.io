@@ -979,13 +979,3 @@ GeoServer支持CSS样式语言，提供了更简洁的样式定义方式：
 6. 设计一个完整的地图样式，包含道路、建筑和标注。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/第04章-OGC标准服务/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/第06章-安全管理与访问控制/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -1659,10 +1659,3 @@ print("已导出", len(list(out_dir.glob("*.txt"))), "张表")
 ```
 
 但注意 `COPY` 不会自动加 `.txt` 到表名——上面用了 `table + '.txt'` 拼路径，实际文件名是对的。这样导出的目录可以直接给需要"目录形式 GTFS"的工具使用。
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第19章-出行时间图与OD对/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第21章-GBFS共享出行数据/" class="chapter-nav__next">下一章 →</a>
-</div>

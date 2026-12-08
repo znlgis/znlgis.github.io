@@ -1877,13 +1877,3 @@ def get_unused_filter(cls, cutoff_date: datetime) -> Q:
 理解 Release 体系是高效使用 Sentry 的关键——没有 Release 数据，Sentry 只能告诉你"有错误发生了"，而有了 Release 数据，Sentry 能告诉你"这个错误是从哪个版本引入的、由哪些 Commit 导致的、影响了多少用户、是否比上个版本更差"。这就是 Release 的核心价值。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/sentry/第08章-告警规则与通知体系/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/sentry/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/sentry/第10章-Dashboards与Discover数据分析/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

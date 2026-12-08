@@ -341,13 +341,3 @@ mpremote run main.py
 下一章将深入讲解 GPIO 基础与引脚配置。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/01-Raspberry-Pi-Pico概述/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/iot/KE3036-Keyes-Pico/03-GPIO基础与引脚配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

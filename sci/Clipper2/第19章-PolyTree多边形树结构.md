@@ -533,11 +533,3 @@ PolyTree 是 Clipper2 中表示层次化多边形的重要结构：
 6. **应用场景**：绘图、SVG 导出、面积计算
 
 当需要保留多边形的层次结构时，使用 PolyTree 而不是 Paths64。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第18章-Minkowski和与差/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第20章-实际应用与最佳实践/" class="chapter-nav__next">下一章 →</a>
-</div>

@@ -580,12 +580,3 @@ IFoxCAD的官方文档是学习的首选资源：
 下一章我们将详细介绍DBTrans事务管理类，这是IFoxCAD最核心的类，也是进行CAD二次开发的基础。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/IFoxCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/IFoxCAD/第02章-DBTrans事务管理核心教程/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

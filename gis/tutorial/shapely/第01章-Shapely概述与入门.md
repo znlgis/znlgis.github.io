@@ -609,12 +609,3 @@ import geopandas as gpd  # 空间数据框分析
 下一章我们将详细介绍 Shapely 的安装与环境配置。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第02章-安装与环境配置/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

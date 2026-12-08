@@ -1023,13 +1023,3 @@ print(f"吞吐量: {n_points/elapsed:.0f} 点/秒")
 掌握这些优化技术，可以让你的空间分析程序从"能跑"变成"跑得快"，从处理千级数据到处理百万级数据。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第14章-几何验证与修复/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第16章-Voronoi图与Delaunay三角剖分/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

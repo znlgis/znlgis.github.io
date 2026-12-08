@@ -40,11 +40,3 @@ title: 附录B 主要标准规范
 - **缺位提示**：平台侧与基础地理实体数据两类标准尚未发布，正文第 05 章对此有专门讨论——缺位本身是判断项，不是可以忽略的空白。
 
 **接下来**：标准解决“怎么做才算对”，政策解决“什么时候必须做”——政策文件的时间线见[附录C](https://znlgis.github.io/gis/bpc/yzt/附录C-主要政策文件/)，标准在具体场景中的落地方式见[第05章](https://znlgis.github.io/gis/bpc/yzt/第05章-标准与规范体系/)。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yzt/附录A-术语表/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yzt/附录C-主要政策文件/" class="chapter-nav__next">下一章 →</a>
-</div>

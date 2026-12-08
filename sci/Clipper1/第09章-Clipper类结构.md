@@ -507,11 +507,3 @@ clipper.Execute(ClipType.ctDifference, result2);
    - 保留共线顶点
 
 理解 Clipper 类的结构是正确使用该库的基础。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper1/第08章-局部极小值与扫描线/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper1/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper1/第10章-布尔运算执行流程/" class="chapter-nav__next">下一章 →</a>
-</div>

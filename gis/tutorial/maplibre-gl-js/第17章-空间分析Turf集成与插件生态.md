@@ -249,11 +249,3 @@ map.addSource('gzip-geojson', {
 | 坐标顺序 | 一律 `[lng, lat]`，`LngLat` 对象要先转数组 |
 | 插件分层 | 协议级（最稳）> 自定义图层 > 直接改私有字段 |
 | 协议扩展 | `addProtocol` 返回值类型必须匹配 `params.type` |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第16章-动态数据动画与时间维度/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-gl-js/第18章-性能优化与最佳实践/" class="chapter-nav__next">下一章 →</a>
-</div>

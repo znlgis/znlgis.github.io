@@ -22,11 +22,3 @@ title: 附录B 主要标准规范
 | CJJ/T 315-2022 | 城市信息模型基础平台技术标准 | CIM 平台 |
 | GB/T 35636-2017 | 地下管线要素分类、代码与图示表达 | 管线数据标准 |
 | GB 18918-2002 | 城镇污水处理厂污染物排放标准（2026 年修改单） | 污水排放 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/附录A-术语表/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/shuiwu/附录C-主要政策文件/" class="chapter-nav__next">下一章 →</a>
-</div>

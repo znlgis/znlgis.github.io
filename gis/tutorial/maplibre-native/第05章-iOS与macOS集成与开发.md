@@ -354,11 +354,3 @@ preset 选错，用了不带 `MLN_WITH_METAL` 的配置。iOS 生产必须用 `i
 | 样式时序 | 图层操作放在 `didFinishLoading` 回调 |
 | macOS 差异 | `NSView` 基类、随 iOS 发版、官方支持次级 |
 | 构建命令 | `cmake --preset ios-metal -DDEVELOPMENT_TEAM_ID=...` |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/第04章-Android集成与开发/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/第06章-渲染引擎与图形后端/" class="chapter-nav__next">下一章 →</a>
-</div>

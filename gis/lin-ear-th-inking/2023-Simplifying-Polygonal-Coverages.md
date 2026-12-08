@@ -182,13 +182,3 @@ JTS 的覆盖简化功能为处理边缘匹配的多边形数据提供了强大�
 - [JTS GitHub 仓库](https://github.com/locationtech/jts)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2023-Alpha-Shapes-in-JTS/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2022-Validating-Polygonal-Coverages/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

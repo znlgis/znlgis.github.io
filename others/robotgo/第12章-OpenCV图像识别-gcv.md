@@ -196,13 +196,3 @@ func opencv() {
 本章我们学习了基于 gcv 子库的 OpenCV 图像识别：它通过模板匹配与特征匹配提供了比位图查找更鲁棒的图像定位能力。我们掌握了基于文件（`FindImgFile`）和基于内存（`FindImg` / `FindAllImg` / `Find` / `FindAll` / `FindX`）的多种查找方式、结果解析与点击，并对比了位图查找与 OpenCV 查找的取舍。下一章我们将探讨 RobotGo 的跨平台开发与新兴的 Cgo-free 构建方式。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/robotgo/第11章-全局事件监听-GoHook/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/robotgo/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/robotgo/第13章-跨平台与Cgo-free构建/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

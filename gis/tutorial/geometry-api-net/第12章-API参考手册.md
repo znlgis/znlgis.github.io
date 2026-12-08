@@ -607,12 +607,3 @@ public enum GeometryType
 本手册涵盖了 geometry-api-net 的所有公共 API。如需更多详细信息，请参阅源代码中的 XML 文档注释。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geometry-api-net/第11章-实战案例/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geometry-api-net/" class="chapter-nav__dir">目录</a>
-</div>
-
-<!-- /NAVIGATION -->

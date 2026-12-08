@@ -343,11 +343,3 @@ print(f"命中 {codes.count(200)}/{len(codes)}")
 | 404 同时表示“无数据”与“资源名错” | `TileOutsideBounds` 与 `InvalidAssetName` 都映射 404 |
 
 下一章进入渲染层：`rescale`、`colormap`、`color_formula`、`algorithm` 分别在哪一步改像素，以及为什么同一份数据在不同重采样下会差出一个像素的地物边界。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第12章-TiTiler架构与部署/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第14章-动态渲染重采样与色彩/" class="chapter-nav__next">下一章 →</a>
-</div>

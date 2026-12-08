@@ -98,11 +98,3 @@ title: 第06章 交互范式：LLM 与空间智能体的三种形态
 4. 用 5.4 节的 40.0% 与 44% 两个数字，估算一个取消人工复核的方案每月需返工多少次，写清样本量与判定口径假设。
 5. 辨析：有人认为“拓扑判定交给大模型、再安排人工抽查即可”。用 5.4 节三类失败反驳，并给出替代流程。
 6. 若单位决定先做知识问答式助手，写出首批 10 个问题必须覆盖的数据范围，并说明为什么不宜从自主规划式起步。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/gisai/第05章-地理空间基础模型从论文模型到公共基线/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/gisai/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/gisai/第07章-从GRA范本到成熟度表三维工程化与决策依据/" class="chapter-nav__next">下一章 →</a>
-</div>

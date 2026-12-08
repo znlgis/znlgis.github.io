@@ -280,11 +280,3 @@ hit_ratio ≈ 1 - 1 / (λ × T)
 | 401 也要 `no-store` | 401 < 500 会被缓存 |
 
 下一章把镜头拉远：从原始影像到可出图的 COG，这条流水线怎么在云上跑起来，以及为什么"转换"这一步最容易被做成瓶颈。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第16章-STAC驱动的动态影像服务/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第18章-云原生影像处理流水线/" class="chapter-nav__next">下一章 →</a>
-</div>

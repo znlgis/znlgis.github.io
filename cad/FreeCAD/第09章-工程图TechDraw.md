@@ -113,13 +113,3 @@ TechDraw 页面引用模型对象。模型变化后，页面需要更新。如�
 完成后修改支架长度参数，重计算模型和图纸，观察尺寸更新情况。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/FreeCAD/第08章-装配设计Assembly/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/FreeCAD/第10章-Draft二维绘图与BIM建筑/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

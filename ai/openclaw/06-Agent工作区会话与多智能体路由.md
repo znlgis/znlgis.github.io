@@ -99,13 +99,3 @@ OpenClaw 会读取工作区中的用户可编辑文件并注入新会话上下�
 Agent 工作区和会话决定 OpenClaw 的长期记忆与执行环境。个人使用可先一个 Agent，接入团队或公共通道后应拆分 Agent、workspace、skills 和工具 profile。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/openclaw/05-多通道消息接入与聊天平台配置/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/openclaw/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/openclaw/07-工具技能插件与能力扩展/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

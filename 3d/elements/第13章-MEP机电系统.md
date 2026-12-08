@@ -1031,11 +1031,3 @@ Console.WriteLine($"共 {model.Elements.Count} 个元素");
 6. **AdaptiveGrid + AdaptiveGraphRouting** 提供了 Dijkstra 最短路径寻路能力，支持障碍物回避和自定义权重
 
 这套工具链使得在纯代码环境下完成从管路设计、流量分配到水力计算的完整 MEP 设计流程成为可能。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/elements/第12章-图与空间搜索/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/elements/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/elements/第14章-组件化生成/" class="chapter-nav__next">下一章 →</a>
-</div>

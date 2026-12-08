@@ -405,13 +405,3 @@ pnpm dsh --profile headless "run the tests"
 - 信号语义：首次信号优雅排空（5 秒 dispose），`SIGTERM` 退 0、`SIGINT` 退 130，二次信号强退；`cordis.patch.yml` 热重载。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第04章-模型配置与供应商体系/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第06章-Python-SDK编程接入/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -1019,13 +1019,3 @@ Pi 的 TUI 就是它最强的交互界面。掌握本章的所有内容，意味
 下一章：[第七章：工具系统内置工具与权限控制](https://znlgis.github.io/ai/pi/07-工具系统内置工具与权限控制/) 将转向 Pi 的**工具系统**：四个核心工具（`read`、`write`、`edit`、`bash`）+ 三个可选只读工具（`grep`、`find`、`ls`）的精确语义，以及如何通过 CLI 参数和配置精确控制模型的工具范围。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/pi/05-配置体系全解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/pi/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/pi/07-工具系统内置工具与权限控制/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

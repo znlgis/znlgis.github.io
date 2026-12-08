@@ -364,13 +364,3 @@ i18n/en/<id>.game.json       → 随条目加载 → mergeLocalized 覆盖详情
 下一章进入玩法层：模板库如何用二十四个场景支撑五十三个条目。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/CHAGS/第05章-Vue应用外壳详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/CHAGS/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/CHAGS/第07章-玩法模板库详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

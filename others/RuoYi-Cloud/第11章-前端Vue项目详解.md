@@ -1057,11 +1057,3 @@ export default {
 6. **常用组件**：字典标签、分页组件
 
 掌握前端项目结构是进行二次开发的基础，理解这些核心模块可以帮助你更好地定制和扩展前端功能。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/RuoYi-Cloud/第10章-文件服务与存储/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/RuoYi-Cloud/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/RuoYi-Cloud/第12章-数据库设计与管理/" class="chapter-nav__next">下一章 →</a>
-</div>

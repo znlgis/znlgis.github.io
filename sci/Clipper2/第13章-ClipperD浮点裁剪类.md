@@ -515,11 +515,3 @@ public PointD(Point64 pt, double scale)
 5. **使用场景**：需要浮点精度的应用
 
 选择 `ClipperD` 还是 `Clipper64` 取决于数据类型和精度需求。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/sci/Clipper2/第12章-Clipper64裁剪类详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/sci/Clipper2/第14章-布尔运算执行流程/" class="chapter-nav__next">下一章 →</a>
-</div>

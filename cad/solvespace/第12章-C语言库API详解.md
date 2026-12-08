@@ -587,13 +587,3 @@ target_link_libraries(my_app ${SLVS_LIB})
 - 下一章: [第13章 - Python绑定开发](https://znlgis.github.io/cad/solvespace/第13章-Python绑定开发/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/solvespace/第11章-命令行工具使用/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/solvespace/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/solvespace/第13章-Python绑定开发/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

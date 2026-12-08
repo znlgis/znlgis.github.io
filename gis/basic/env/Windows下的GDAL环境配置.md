@@ -51,12 +51,3 @@ C:\OSGeo4W\bin
 到此GDAL环境基本配置完成。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/basic/env/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/basic/env/在Ubuntu WSL2里配置GDAL Docker环境/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

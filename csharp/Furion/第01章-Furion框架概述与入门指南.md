@@ -572,12 +572,3 @@ Furion作为一款国产.NET开源框架，以其零入侵、极简设计、高�
 > **下一章预告**：第二章将详细介绍Furion的开发环境搭建和项目创建过程，带你从零开始构建一个完整的Furion项目。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/Furion/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/Furion/第02章-环境搭建与项目创建/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

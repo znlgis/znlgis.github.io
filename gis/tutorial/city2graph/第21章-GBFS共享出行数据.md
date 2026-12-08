@@ -957,12 +957,3 @@ print(counts.describe())
 5. **接入网络才是分析的开始**：`bridge_nodes` 把站点挂到街道/公交层，`network_costs` 与 `create_isochrone` 把点变成可达范围，`gdf_to_pyg` 把点变成特征。
 
 下一章讨论元路径（metapath）：当图里存在多种节点与多类边时，如何把 `amenity → segment → segment → amenity` 这种多跳语义压成一条可直接学习的边。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第20章-合成GTFS与OSM公交/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第22章-元路径建图/" class="chapter-nav__next">下一章 →</a>
-</div>
-

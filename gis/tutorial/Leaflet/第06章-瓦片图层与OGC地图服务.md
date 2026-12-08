@@ -311,11 +311,3 @@ layer.on('tileerror', e => {
 | TMS | `tms: true` 或 `{-y}` 二选一，不要同时用 |
 | WMS 轴序 | 1.3.0 + EPSG:4326 是纬度在前，Leaflet 自动处理但依赖 `version` 与 `crs` 传对 |
 | 调试手段 | `tileerror` + Network 面板看真实请求 URL |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第05章-图层体系与图层控制/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/Leaflet/第07章-矢量图层与路径绘制/" class="chapter-nav__next">下一章 →</a>
-</div>

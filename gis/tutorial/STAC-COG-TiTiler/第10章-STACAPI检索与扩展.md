@@ -406,11 +406,3 @@ cql2-text    OK
 | 扩展 | 按需开启，注意 filter/query 重复、sort 与 token 耦合 |
 
 下一章讲浏览层：STAC Browser 的部署模式、配置项、与静态目录/API 的对接，以及部署到 GitHub Pages 时的限制。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第09章-pgstac与PostgreSQL后端/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第11章-STACBrowser与目录浏览/" class="chapter-nav__next">下一章 →</a>
-</div>

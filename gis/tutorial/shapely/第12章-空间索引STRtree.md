@@ -732,13 +732,3 @@ print(f"空间连接结果数: {join_result.shape[1]}")
 空间索引是处理大规模空间数据的基础，掌握 STRtree 的使用可以让您的空间分析程序获得数量级的性能提升。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第11章-线性参考/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/shapely/第13章-序列化与反序列化/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -33,11 +33,3 @@ title: 附录C 主要政策文件与法律法规
 | 《中华人民共和国传染病防治法》 | 2025-04-30 修订公布 | 疫情信息通报与监测预警 |
 | 《突发公共卫生事件应急条例》 | 2024-06-28 修订 | 公共卫生事件监测预警与应急处置 |
 | 《大型群众性活动安全管理条例》 | 国务院令第505号，2007-10-01 施行 | 大型活动安全许可与安保要求 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/yingji/附录B-主要标准规范/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/yingji/附录D-缩略语对照/" class="chapter-nav__next">下一章 →</a>
-</div>

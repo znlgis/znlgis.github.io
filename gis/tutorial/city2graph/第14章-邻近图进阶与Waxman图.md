@@ -1288,12 +1288,3 @@ Waxman 图的随机性还会带来另一类问题：不同批次的图结构不�
 - **调参思路**：半径由目标平均度反推；Waxman 先固定 r₀ 扫 β 定密度，再固定 β 扫 r₀ 定长度尺度；EMST 无参数但要注意唯一性与连通性。
 
 下一章进入多层图的构建：如何用 `bridge_nodes` 在层间建立邻近边，用 `group_nodes` 把点归入面。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第13章-邻近图基础KNN与Delaunay/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第15章-桥接节点与节点分组/" class="chapter-nav__next">下一章 →</a>
-</div>
-

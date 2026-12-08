@@ -245,13 +245,3 @@ description: 何时使用这个 Skill
 `mcp-builder` 扩展 AI 能调用的外部能力，`workflow-runner` 扩展 AI 的多角色协作方式，`writing-skills` 扩展方法论本身。掌握这三者后，你不仅能使用 superpowers-zh，还能围绕团队实际问题持续扩展它。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/superpowers-zh/08-中国特色Skills与本土团队落地/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/superpowers-zh/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/superpowers-zh/10-团队实战落地排障与最佳实践/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

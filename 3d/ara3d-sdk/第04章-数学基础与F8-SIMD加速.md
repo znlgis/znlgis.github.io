@@ -285,11 +285,3 @@ for (; i < vertices.Length; i++)
 - 日常用标量类型，热点再上 SIMD。
 
 下一章我们用这些数学工具，进入 `Ara3D.Geometry` 的网格与程序化建模。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第03章-核心基础库Core详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第05章-几何与网格建模/" class="chapter-nav__next">下一章 →</a>
-</div>

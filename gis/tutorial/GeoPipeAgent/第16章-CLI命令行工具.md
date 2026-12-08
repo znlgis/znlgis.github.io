@@ -436,13 +436,3 @@ done
 **导航**：[← 第十五章：数据模型与错误体系](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第15章-数据模型与错误体系/) ｜ [第十七章：Skill 文件与 AI 集成 →](https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第17章-Skill文件与AI集成/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第15章-数据模型与错误体系/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/GeoPipeAgent/第17章-Skill文件与AI集成/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

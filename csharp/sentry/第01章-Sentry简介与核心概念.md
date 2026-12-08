@@ -581,12 +581,3 @@ Sentry 的 FSL 协议在开源社区引发过争议。支持者认为它保护�
 以上是 Sentry 的核心概念与背景介绍。在下一章中，我们将开始动手实践——注册 Sentry 账号、创建 Organization 和 Project、获取 DSN、并在 .NET 应用中完成 SDK 的初始化配置。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/sentry/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/sentry/第02章-Sentry架构全景/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

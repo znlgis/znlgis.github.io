@@ -200,13 +200,3 @@ HealthReport 这个结构看着简单，实际是告警系统对接的契约。I
 - [GeoServer 监控插件文档](https://docs.geoserver.org/latest/en/user/extensions/monitoring/index.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/第14章-资源与模板管理/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/第16章-高级功能与扩展服务/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

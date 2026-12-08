@@ -317,10 +317,3 @@ CMake 配置阶段直接 FATAL。原因是从旧脚本复制了 `-DMLN_LEGACY_RE
 | 老开关 | `MLN_LEGACY_RENDERER`、`MLN_DRAWABLE_RENDERER` 传入即 FATAL |
 | 构建 | CMake 3.25+ / C++20 / Bazel 8.6.0 / `CMakePresets.json` |
 | 平台分级 | Android、iOS 为核心项目；macOS、Linux、Windows、Node 为次级 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/maplibre-native/第02章-架构总览与模块划分/" class="chapter-nav__next">下一章 →</a>
-</div>

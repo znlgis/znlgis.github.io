@@ -412,11 +412,3 @@ Saver 的实现会演进：字段会增加、状态可能被外置、增量编�
 - 升级按"初始化 schema → 铺新代码 → 激活 v1 → 开高级特性"四步走，激活后不可回退。
 
 下一章进入流式响应与事件模型，届时这些 checkpoint 会在中断与恢复之间以事件形式暴露出来。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第13章-Graph-Core进阶特性/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/java/spring-ai-alibaba/第15章-流式响应与事件模型/" class="chapter-nav__next">下一章 →</a>
-</div>

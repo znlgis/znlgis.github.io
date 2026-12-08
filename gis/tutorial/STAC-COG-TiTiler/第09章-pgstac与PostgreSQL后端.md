@@ -445,11 +445,3 @@ DELETE FROM pgstac.searches WHERE lastused < now() - interval '30 days';
 | 运维 | ensure_partitions 预建、DROP PARTITION 删数据、调 autovacuum |
 
 下一章回到 API 侧：/search 的参数细节、CQL2 过滤的写法、扩展怎么组合，以及分页与排序的边界。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第08章-stac-fastapi服务开发/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第09章-pgstac与PostgreSQL后端/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/STAC-COG-TiTiler/第10章-STACAPI检索与扩展/" class="chapter-nav__next">下一章 →</a>
-</div>

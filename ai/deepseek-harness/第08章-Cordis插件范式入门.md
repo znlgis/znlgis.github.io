@@ -359,13 +359,3 @@ export function apply(ctx: Context, config: Config) {
 - **最小插件骨架** = 类型声明合并 + 配置 schema + Service 子类 + `apply` 里的 effect 注册 + `cordis.yml` 挂载；这是第 9-12 章的共同基石。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第07章-ACP与JSON-RPC自动化接入/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/deepseek-harness/第09章-源码架构与仓库布局/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

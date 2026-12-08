@@ -720,13 +720,3 @@ curl -u admin:geoserver http://localhost:8080/geoserver/rest/about/version.json
 6. 调整JVM参数，观察对GeoServer性能的影响。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/第01章-GeoServer概述与入门/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver/第03章-数据管理与发布/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -1300,13 +1300,3 @@ Sentry 的公开 API 文档托管在 [docs.sentry.io/api/](https://docs.sentry.i
 *（第十一章完）*
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/sentry/第10章-Dashboards与Discover数据分析/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/csharp/sentry/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/sentry/第12章-事件摄取管道深度解析/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

@@ -703,12 +703,3 @@ Admin.NET是一个功能完善、开箱即用的.NET通用权限开发框架。�
 无论你是.NET新手还是有经验的开发者，Admin.NET都能为你提供一个快速起步的平台。让我们开始Admin.NET的学习之旅吧！
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/csharp/Admin.NET/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/csharp/Admin.NET/第02章-环境搭建与项目运行/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

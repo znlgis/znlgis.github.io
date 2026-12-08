@@ -329,13 +329,3 @@ public class DataStoreMigrator
 - [PostGIS 配置](https://docs.geoserver.org/latest/en/user/data/database/postgis.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/第04章-工作空间管理API实战/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/geoserver-rest-api/第06章-要素类型与图层管理/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

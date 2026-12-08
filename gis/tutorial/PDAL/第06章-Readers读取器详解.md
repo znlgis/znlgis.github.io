@@ -285,11 +285,3 @@ cat cloud.csv | pdal translate -i STDIN -o out.las -r readers.text \
 | gdal | 栅格转点；`header` 映射波段；`memorycopy` 换内存；受 `GDAL_CACHEMAX` 影响 |
 | 多 reader | 并列即多输入；下游只能用维度交集，缺的维度静默填 0 |
 | glob | 只在 pipeline 文件内展开，命令行不展开 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第05章-PipelineJSON与Stage模型/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/PDAL/第07章-Writers写入器详解/" class="chapter-nav__next">下一章 →</a>
-</div>

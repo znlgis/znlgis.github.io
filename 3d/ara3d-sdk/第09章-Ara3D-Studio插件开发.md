@@ -222,11 +222,3 @@ public class SelectLargeElements : SimpleCommand
 - 五种范式：生成器、类型化修改器、FlowObject 修改器、动画生成器、命令。
 
 下一章是压轴——二次开发实战：Bowerbird 实时脚本、Revit 插件、以及完整的构建/测试/发布工作流。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第08章-BIM与IFC数据处理/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/ara3d-sdk/第10章-二次开发实战构建测试与发布/" class="chapter-nav__next">下一章 →</a>
-</div>

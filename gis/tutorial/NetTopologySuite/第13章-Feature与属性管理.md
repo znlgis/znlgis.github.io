@@ -595,13 +595,3 @@ foreach (var group in groups)
 - [NetTopologySuite.Features](https://www.nuget.org/packages/NetTopologySuite.Features/)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/NetTopologySuite/第12章-矢量切片生成/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/NetTopologySuite/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/NetTopologySuite/第14章-高级功能与性能优化/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

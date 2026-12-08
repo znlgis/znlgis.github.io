@@ -220,13 +220,3 @@ asyncio.run(translate_multiple())
 - 需要更精细控制（自定义转换器 / 导出器）时，进入下一章的 Workflow API。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/ai/docutranslate/05-支持的文件格式与工作流详解/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/ai/docutranslate/07-Workflow高级API开发/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

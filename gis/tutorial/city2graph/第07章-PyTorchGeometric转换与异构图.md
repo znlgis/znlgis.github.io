@@ -1350,11 +1350,3 @@ print(result["pred"].notna().sum(), "/", len(result))
 ---
 
 > 下一章转向城市形态：`morphological_graph` 把建筑、地块镶嵌与街道段组织成三类节点、三种关系的异构图。本章学到的 `HeteroData` 结构、边类型三元组、无向边的反向存储，都会在那里以真实数据规模出现。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第06章-图转换与NetworkX互操作/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/city2graph/第08章-形态学图基础/" class="chapter-nav__next">下一章 →</a>
-</div>

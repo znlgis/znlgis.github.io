@@ -286,13 +286,3 @@ XbimXplorer 也对应有键盘快捷键。建议在企业项目中保留这些�
 下一章开始进入 Open BIM 生态的其他主流模块：COBie、IDS、BCF。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/第12章-几何表达布尔运算与三角网格生成/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第14章-COBie数据交换与XbimCobieExpress/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

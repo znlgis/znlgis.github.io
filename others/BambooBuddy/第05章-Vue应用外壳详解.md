@@ -621,13 +621,3 @@ ticker = setInterval(() => {
 到这一章为止，外壳的所有零件都摆出来了：怎么启动、怎么路由、状态存在哪、八个视图与两个游戏宿主各管什么。日常页面读的每一份数据都来自 `@bamboo/content`——下一章把那份内容拆开，看一份 509 字节的任务 JSON 里到底有什么。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/others/BambooBuddy/第04章-核心契约与游戏生命周期/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/others/BambooBuddy/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/others/BambooBuddy/第06章-内容数据模型与任务JSON/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

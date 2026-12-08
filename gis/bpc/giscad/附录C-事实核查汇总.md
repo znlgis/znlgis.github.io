@@ -54,11 +54,3 @@ title: 附录C 事实核查汇总
 ## C.2 一条关于标准编号的更正
 
 初稿任务书中曾把“GB/T 35636”当作管线数据标准，这是错误的。GB/T 35636—2017 的名称是《城市地下空间测绘规范》，属地下空间测绘成果规范；地下管线数据交换的国家标准是 GB/T 29806—2013《信息技术 地下管线数据交换技术要求》；数据结构与建库的行业标准是 CJJ/T 269—2017《城市综合地下管线信息系统技术规范》；CJJ 61—2017 是《城市地下管线探测技术规程》，管“怎么测”而非“怎么存”。四者的分工在正文第 5 章已按此更正。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/giscad/附录B-工具与格式速查/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/附录D-合规与合法性审查/" class="chapter-nav__next">下一章 →</a>
-</div>

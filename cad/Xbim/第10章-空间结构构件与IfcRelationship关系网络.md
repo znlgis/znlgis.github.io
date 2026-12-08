@@ -260,13 +260,3 @@ foreach (var p in model.Instances.OfType<IIfcProduct>())
 下一章开始我们进入 Xbim 的另一半重头戏 —— 几何引擎 `XbimGeometry`。
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/cad/Xbim/第09章-属性集量集材料与分类系统/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/cad/Xbim/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/cad/Xbim/第11章-XbimGeometry几何引擎架构与OCCT集成/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

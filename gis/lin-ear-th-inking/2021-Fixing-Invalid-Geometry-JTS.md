@@ -312,13 +312,3 @@ JTS 提供了完整的几何验证和修复工具链：
 - [PostGIS 几何有效性](https://postgis.net/docs/using_postgis_dbmanagement.html)
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2021-KdTree-Query-Optimization/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/lin-ear-th-inking/2020-JTS-Overlay-Next-Generation/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->

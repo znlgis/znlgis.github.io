@@ -531,11 +531,3 @@ public abstract class MappingBase : Element
 - **元素生命周期**：创建 → 几何计算 → 序列化 → 反序列化
 
 下一章将深入 Elements 的几何系统核心——向量、曲线与多边形。
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/3d/elements/第01章-Elements概述与快速入门/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/3d/elements/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/3d/elements/第03章-几何系统（上）向量曲线与多边形/" class="chapter-nav__next">下一章 →</a>
-</div>

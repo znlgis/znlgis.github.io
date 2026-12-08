@@ -53,11 +53,3 @@ title: 附录B 工具与格式速查
 | glTF | 传输格式 | Web 端三维模型传输 | Khronos 标准，3D Tiles 的几何载体 |
 | 倾斜摄影/点云 | 数据源 | 实景三维建模 | 常用 OSGB、LAS/LAZ、E57 等格式 |
 | 三维引擎 | 平台组件 | 场景渲染与交互 | Cesium、Unreal、Unity、国产引擎等 |
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/bpc/giscad/附录A-术语与缩略语/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/bpc/giscad/附录C-事实核查汇总/" class="chapter-nav__next">下一章 →</a>
-</div>

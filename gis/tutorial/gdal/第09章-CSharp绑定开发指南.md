@@ -1288,13 +1288,3 @@ Console.WriteLine("\n=== 完成 ===");
 5. 如何处理 GDAL 中的大文件和内存管理？
 
 <!-- NAVIGATION -->
-
----
-
-<div class="chapter-nav">
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/第08章-Java绑定开发指南/" class="chapter-nav__prev">← 上一章</a>
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/" class="chapter-nav__dir">目录</a>
-  <a href="https://znlgis.github.io/gis/tutorial/gdal/第10章-命令行工具详解/" class="chapter-nav__next">下一章 →</a>
-</div>
-
-<!-- /NAVIGATION -->
